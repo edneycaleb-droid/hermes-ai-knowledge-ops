@@ -1,0 +1,80 @@
+{
+  "categories": [
+    "agent",
+    "api",
+    "mcp_server",
+    "memory",
+    "plugin",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [],
+    "targets_matched": [
+      "mcp"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://agents.md",
+    "https://aiyourwork.chat/guides/lead-follow-up-for-service-companies?utm_source=github&utm_medium=readme&utm_campaign=lead-follow-up-demo-en#sample-enquiry",
+    "https://aiyourwork.chat/services?utm_source=github&utm_medium=readme&utm_campaign=agent-harness-setup#implementation-request",
+    "https://aiyourwork.chat/services?utm_source=github&utm_medium=readme&utm_campaign=agent-workflow-assessment#implementation-request",
+    "https://antigravity.google",
+    "https://betterloopai.com/check/from-agent-readme",
+    "https://betterloopai.com/check?utm_source=github&utm_medium=readme&utm_campaign=mcasp",
+    "https://betterloopai.com/docs/ai-crawler-access?utm_source=github&utm_medium=readme&utm_campaign=mcasp-crawler-guide",
+    "https://betterloopai.com/docs/install#verify",
+    "https://betterloopai.com/docs/mcp/from-docker-agent",
+    "https://betterloopai.com/pricing/from-readme",
+    "https://code.claude.com/docs/en/agent-sdk/overview",
+    "https://code.claude.com/docs/en/mcp",
+    "https://code.claude.com/docs/en/overview",
+    "https://code.claude.com/docs/en/sub-agents",
+    "https://cognition.ai/blog/agent-trace",
+    "https://cognition.ai/blog/closing-the-agent-loop-devin-autofixes-review-comments",
+    "https://cognition.ai/blog/devin-can-now-schedule-devins",
+    "https://cognition.ai/blog/how-cognition-uses-devin-to-build-devin",
+    "https://cursor.com",
+    "https://dvc.org/",
+    "https://fainir.gumroad.com/l/rbzbacf?wanted=true&utm_source=github&utm_medium=readme&utm_campaign=coding-agent-readme-git-review-pack",
+    "https://gethandyai.app/#install",
+    "https://github.com/Arize-ai/phoenix",
+    "https://github.com/BerriAI/litellm",
+    "https://github.com/ComposioHQ/composio",
+    "https://github.com/CopilotKit/CopilotKit",
+    "https://github.com/FoundationAgents/MetaGPT",
+    "https://github.com/NVIDIA/NeMo-Guardrails",
+    "https://github.com/NousResearch/hermes-agent",
+    "https://github.com/OpenHands/OpenHands",
+    "https://github.com/SWE-agent/SWE-agent",
+    "https://github.com/SWE-agent/mini-swe-agent",
+    "https://github.com/affaan-m/everything-claude-code",
+    "https://github.com/agentscope-ai/agentscope",
+    "https://github.com/agentscope-ai/agentscope-runtime",
+    "https://github.com/agno-agi/agno",
+    "https://github.com/assafelovic/gpt-researcher",
+    "https://github.com/browserbase/stagehand",
+    "https://github.com/camel-ai/camel"
+  ],
+  "environment_variable_names": [
+    "PORTABILITY",
+    "PORTFOLIO",
+    "SUPPORTING",
+    "URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "hermes",
+  "provenance_receipt": "generated/receipts/fainir-most-capable-agent-system-prompt.json",
+  "schema_version": 1,
+  "source_repository": "fainir/most-capable-agent-system-prompt",
+  "source_url": "https://github.com/fainir/most-capable-agent-system-prompt",
+  "status": "disabled_pending_review"
+}

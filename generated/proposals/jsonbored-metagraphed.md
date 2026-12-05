@@ -2,12 +2,12 @@
 
 ## Decision
 
-**REVIEW** — quality 78/100; bounded learning adjustment +0.
+**REVIEW** — quality 76/100; bounded learning adjustment +0.
 
 ## Source
 
 - Repository: https://github.com/JSONbored/metagraphed
-- Categories: agent, api, mcp_server, memory, skill, tool, workflow
+- Categories: agent, api, mcp_server, memory, plugin, skill, tool, workflow
 - License: AGPL-3.0
 - Default branch: `main`
 - Collected via: GitHub REST API GET only
@@ -17,13 +17,13 @@
 - provenance: **10/10** — Canonical GitHub identity and retrieval timestamp
 - source_authority: **7/10** — Trusted owner or non-fork upstream
 - maintenance: **10/10** — Last push 0 days ago
-- documentation: **10/10** — README length 34054
+- documentation: **10/10** — README length 35719
 - license: **4/10** — SPDX AGPL-3.0
 - testing: **4/10** — Test/CI signal in sampled metadata
 - security: **10/10** — 0 critical, 0 high findings
-- interoperability: **9/10** — Compatibility target matches
+- interoperability: **7/10** — Compatibility target matches
 - reproducibility: **10/10** — Versioned dependency manifest
-- adoption: **4/10** — 12 stars
+- adoption: **4/10** — 11 stars
 
 ## Static security review
 

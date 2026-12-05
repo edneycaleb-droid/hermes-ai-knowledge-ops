@@ -1,0 +1,18 @@
+{
+  "api_url": "https://api.github.com/repos/metorial/metorial-platform",
+  "canonical_repository": "metorial/metorial-platform",
+  "canonical_url": "https://github.com/metorial/metorial-platform",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "dev",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T02:02:22.210068Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "b47f0abb15edda3a851896f9c0d2e081254bb264c3af3c5803b70a63cfa89809",
+  "sampled_file_digests": {
+    ".github/workflows/test.yml": "0e84116d2912478c7b6664a26b1600891bc5d39c85ade257e491bed0e9d5d8af",
+    "LICENSE": "0ffdfa199ab3ac8164c6837e64a6ba4d8c5d4be4f76e783f445453e041803591",
+    "README.md": "b113b5c5f5a4a62559283f187a0fd0f6f8fe0c05e354caf9447bc67c57f2eb68",
+    "package.json": "30ecee674d68eee1bddaae2aec1d3b49ddbfb9310d99a02a66b613a44e3beaea"
+  },
+  "source_query": "topic:mcp-server language:typescript stars:>10"
+}

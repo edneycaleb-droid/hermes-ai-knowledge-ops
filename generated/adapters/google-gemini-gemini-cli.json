@@ -1,0 +1,85 @@
+{
+  "categories": [
+    "agent",
+    "mcp_server",
+    "memory",
+    "plugin",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "mcp"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://ai.google.dev/gemini-api/docs",
+    "https://aistudio.google.com/apikey",
+    "https://antigravity.google/blog/gemini-4-argon-in-google-antigravity",
+    "https://antigravity.google/docs/cli/gcli-migration",
+    "https://antigravity.google/download",
+    "https://antigravity.google/product/antigravity-cli",
+    "https://api.star-history.com/badge?repo=google-gemini/gemini-cli",
+    "https://api.star-history.com/badge?repo=google-gemini/gemini-cli&theme=dark",
+    "https://assets.codewiki.google/readme-badge/static.svg",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
+    "https://codewiki.google/github.com/google-gemini/gemini-cli?utm_source=badge&utm_medium=github&utm_campaign=github.com/google-gemini/gemini-cli",
+    "https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/",
+    "https://geminicli.com/docs/",
+    "https://geminicli.com/docs/extensions/writing-extensions",
+    "https://github.com/GoogleCloudPlatform/vertex-ai-creative-studio/tree/main/experiments/mcp-genmedia",
+    "https://github.com/google-gemini/gemini-api-cli",
+    "https://github.com/google-gemini/gemini-api-cli/releases",
+    "https://github.com/google-gemini/gemini-cli",
+    "https://github.com/google-gemini/gemini-cli.git",
+    "https://github.com/google-gemini/gemini-cli/actions/workflows/chained_e2e.yml",
+    "https://github.com/google-gemini/gemini-cli/actions/workflows/chained_e2e.yml/badge.svg",
+    "https://github.com/google-gemini/gemini-cli/actions/workflows/ci.yml",
+    "https://github.com/google-gemini/gemini-cli/actions/workflows/ci.yml/badge.svg",
+    "https://github.com/google-gemini/gemini-cli/blob/main/LICENSE",
+    "https://github.com/google-gemini/gemini-cli/issues",
+    "https://github.com/google-gemini/gemini-cli/security/advisories",
+    "https://github.com/orgs/google-gemini/projects/11",
+    "https://img.shields.io/github/license/google-gemini/gemini-cli",
+    "https://img.shields.io/npm/v/@google/gemini-cli",
+    "https://learn.deeplearning.ai/courses/gemini-cli-code-and-create-with-an-open-source-agent/information",
+    "https://registry.npmjs.org/",
+    "https://www.geminicli.com/docs/changelogs",
+    "https://www.geminicli.com/docs/cli/checkpointing",
+    "https://www.geminicli.com/docs/cli/custom-commands",
+    "https://www.geminicli.com/docs/cli/enterprise",
+    "https://www.geminicli.com/docs/cli/gemini-md",
+    "https://www.geminicli.com/docs/cli/headless",
+    "https://www.geminicli.com/docs/cli/sandbox",
+    "https://www.geminicli.com/docs/cli/telemetry",
+    "https://www.geminicli.com/docs/cli/token-caching"
+  ],
+  "environment_variable_names": [
+    "CODER_AGENT_PORT",
+    "GEMINI_API_KEY",
+    "GITHUB_TOKEN",
+    "GOOGLE_API_KEY",
+    "IMPORTANT",
+    "YOUR_API_KEY"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "hermes",
+  "provenance_receipt": "generated/receipts/google-gemini-gemini-cli.json",
+  "schema_version": 1,
+  "source_repository": "google-gemini/gemini-cli",
+  "source_url": "https://github.com/google-gemini/gemini-cli",
+  "status": "disabled_pending_review"
+}

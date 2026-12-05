@@ -1,0 +1,18 @@
+{
+  "api_url": "https://api.github.com/repos/chris-madsen/Hybrid-RAG",
+  "canonical_repository": "chris-madsen/Hybrid-RAG",
+  "canonical_url": "https://github.com/chris-madsen/Hybrid-RAG",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T02:01:53.572070Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "1766ed9e60ded31611c34fec71179766d1134797033f9cc344a7a165a2676f04",
+  "sampled_file_digests": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "README.md": "af441f5baf67be8425bb322fffe0da2afec81091a3858071e546b44afc1d8968",
+    "package.json": "f932ddb8c0bb57cf9cca7ae2d4643623ccbea22b1b7271f032f853b0ad781cb2",
+    "pyproject.toml": "a88e565d9fe35f4dbc5527dba7cae389077230900866b65ea59510277c0a0542"
+  },
+  "source_query": "\"hermes agent\" skill in:name,description,readme"
+}

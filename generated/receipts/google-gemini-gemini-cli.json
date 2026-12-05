@@ -1,0 +1,19 @@
+{
+  "api_url": "https://api.github.com/repos/google-gemini/gemini-cli",
+  "canonical_repository": "google-gemini/gemini-cli",
+  "canonical_url": "https://github.com/google-gemini/gemini-cli",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T02:02:30.358247Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "d08f05f8e306bfc66cc0be5e11484d7557584dd9470c04e6b1b1453031f1c579",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "2cf6e7110cb88e9f4fdf3a63d320fe171eb6432d3da77da85e649fccb4f32539",
+    "Dockerfile": "eef725f84e1ec01dde77931a1ce2d4b220e3de5f463405741bad31e3e538835f",
+    "LICENSE": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+    "README.md": "1dcb655995df3a664a7052a0c25d73565d698bc95d8d8965ecad95ef7d2a4568",
+    "package.json": "ee5ef3a3f42a45d082b2199eabae245d65efd05fd52700a3b255b5f0c560631a"
+  },
+  "source_query": "topic:mcp-server language:typescript stars:>10"
+}

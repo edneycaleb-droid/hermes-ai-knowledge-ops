@@ -1,0 +1,58 @@
+{
+  "categories": [
+    "agent",
+    "mcp_server",
+    "plugin",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "hermes",
+      "mcp",
+      "typescript"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://a2a-protocol.org/latest/specification/",
+    "https://ap2-protocol.org/ap2/specification/",
+    "https://datatracker.ietf.org/doc/draft-ietf-webbotauth-httpsig-protocol/",
+    "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+    "https://github.com/Kigenka/shokai/discussions",
+    "https://img.shields.io/badge/license-Apache--2.0-9c4a32",
+    "https://img.shields.io/badge/node-%3E%3D22-555555",
+    "https://img.shields.io/badge/specification-v0.5.0-2c4a6c",
+    "https://img.shields.io/badge/wire-shokai%2F0.5-2c4a6c",
+    "https://modelcontextprotocol.io",
+    "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+    "https://personalagentprotocol.org/docs/spec",
+    "https://shokaiprotocol.com/demo",
+    "https://shokaiprotocol.com/docs/film-transcripts#hero",
+    "https://shokaiprotocol.com/story/films/hero.mp4",
+    "https://www.agenticcommerce.dev",
+    "https://www.axios.com/2026/10/22/ai-agents-banks-unauthorized-accounts-access"
+  ],
+  "environment_variable_names": [
+    "HOST"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "hermes",
+  "provenance_receipt": "generated/receipts/kigenka-shokai.json",
+  "schema_version": 1,
+  "source_repository": "Kigenka/shokai",
+  "source_url": "https://github.com/Kigenka/shokai",
+  "status": "disabled_pending_review"
+}

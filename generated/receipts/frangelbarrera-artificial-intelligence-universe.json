@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/frangelbarrera/Artificial-Intelligence-Universe",
+  "canonical_repository": "frangelbarrera/Artificial-Intelligence-Universe",
+  "canonical_url": "https://github.com/frangelbarrera/Artificial-Intelligence-Universe",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T02:02:00.511973Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "8ae8266f3e3301e095461679a88f64e10c2cfbbb0239829b109c7d7a3873d7aa",
+  "sampled_file_digests": {
+    "LICENSE": "03131a188f0071d4b24e3ee8ea386f211de5d7d4e935a48bb1ba41ee86b06794",
+    "README.md": "d06c4c2a61ec210c7454be615646860b0f5c99e964cfc4d64645d608f089eff1"
+  },
+  "source_query": "\"model context protocol\" hermes in:name,description,readme"
+}

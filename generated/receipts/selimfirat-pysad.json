@@ -1,0 +1,18 @@
+{
+  "api_url": "https://api.github.com/repos/selimfirat/pysad",
+  "canonical_repository": "selimfirat/pysad",
+  "canonical_url": "https://github.com/selimfirat/pysad",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "master",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T02:02:07.086407Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "a48da210e2216592fe5e4b8e111cd68989ef46daf8eb12933ba1356c06b2cfb5",
+  "sampled_file_digests": {
+    ".mcp.json": "dd793705314cd6e133e4c6cb043dd403cf938ee90d88f3650afbc1eb666362c4",
+    "LICENSE": "77b64202057c14156bf713a679b24743cd064b9bfbb18985fe72d30dc479a59f",
+    "README.md": "d014a58e974e079173caa97fb374bf0226cb80e3008ee3924779bcce7816e260",
+    "pyproject.toml": "69b8eb1e472247e598779ade5a38333cb07fa27cdfa1dcc5db10a5c72a6e0fa6"
+  },
+  "source_query": "topic:mcp-server language:python stars:>10"
+}

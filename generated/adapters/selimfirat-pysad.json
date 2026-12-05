@@ -1,0 +1,86 @@
+{
+  "categories": [
+    "mcp_server",
+    "memory",
+    "plugin",
+    "skill",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [],
+    "targets_matched": [
+      "mcp",
+      "python"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://anaconda.org/conda-forge/pysad",
+    "https://colab.research.google.com/github/selimfirat/pysad/blob/master/examples/quickstart.ipynb",
+    "https://contrib.rocks/image?repo=selimfirat/pysad",
+    "https://coveralls.io/github/selimfirat/pysad?branch=master",
+    "https://doi.org/10.5281/zenodo.22983312",
+    "https://github.com/adaptive-machine-learning/CapyMOA",
+    "https://github.com/online-ml/river",
+    "https://github.com/selimfirat/pysad",
+    "https://github.com/selimfirat/pysad.git",
+    "https://github.com/selimfirat/pysad/actions/workflows/coverage.yml",
+    "https://github.com/selimfirat/pysad/blob/master/LICENSE",
+    "https://github.com/selimfirat/pysad/blob/master/README_zh.md",
+    "https://github.com/selimfirat/pysad/blob/master/benchmarks/compare.py",
+    "https://github.com/selimfirat/pysad/commits/master",
+    "https://github.com/selimfirat/pysad/discussions",
+    "https://github.com/selimfirat/pysad/graphs/contributors",
+    "https://github.com/selimfirat/pysad/issues",
+    "https://github.com/selimfirat/pysad/labels/good%20first%20issue",
+    "https://github.com/selimfirat/pysad/network/dependents",
+    "https://github.com/selimfirat/pysad/releases",
+    "https://github.com/selimfirat/pysad/tree/master/rust",
+    "https://github.com/yzhao062/pyod",
+    "https://huggingface.co/spaces/selimfirat/pysad-space",
+    "https://img.shields.io/badge/Colab-Open%20Notebook-00757a?style=flat-square&logo=googlecolab&logoColor=white&labelColor=0d1b22",
+    "https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22983312-00757a?style=flat-square&labelColor=0d1b22",
+    "https://img.shields.io/badge/Hugging%20Face-PySAD%20Space-00757a?style=flat-square&logo=huggingface&logoColor=white&labelColor=0d1b22",
+    "https://img.shields.io/badge/JupyterLite-Notebooks-00757a?style=flat-square&logo=jupyter&logoColor=white&labelColor=0d1b22",
+    "https://img.shields.io/badge/Playground-WebAssembly-00757a?style=flat-square&logo=huggingface&logoColor=white&labelColor=0d1b22",
+    "https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fresults.pre-commit.ci%2Fbadge%2Fgithub%2Fselimfirat%2Fpysad%2Fmaster.svg&query=substring-after",
+    "https://img.shields.io/conda/vn/conda-forge/pysad?style=flat-square&logo=condaforge&logoColor=white&label=conda-forge&labelColor=0d1b22&color=00757a",
+    "https://img.shields.io/coverallsCoverage/github/selimfirat/pysad?branch=master&style=flat-square&logo=coveralls&logoColor=white&label=coverage&labelColor=0d1b22&color=00757a",
+    "https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fselimfirat%2Fpysad%2Fmaster%2Fdocs%2F_static%2Fmemory.json&style=flat-square&labelColor=0d1b22",
+    "https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fselimfirat%2Fpysad%2Fmaster%2Fdocs%2F_static%2Fmultivariate_detectors.json&style=flat-square&labelColor=0d1b22",
+    "https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fselimfirat%2Fpysad%2Fmaster%2Fdocs%2F_static%2Fthroughput.json&style=flat-square&labelColor=0d1b22",
+    "https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fselimfirat%2Fpysad%2Fmaster%2Fdocs%2F_static%2Funivariate_detectors.json&style=flat-square&labelColor=0d1b22",
+    "https://img.shields.io/github/actions/workflow/status/selimfirat/pysad/coverage.yml?branch=master&style=flat-square&logo=githubactions&logoColor=white&label=tests&labelColor=0d1b22&color=1b7f5c",
+    "https://img.shields.io/github/last-commit/selimfirat/pysad?style=flat-square&label=last%20commit&labelColor=0d1b22&color=00757a",
+    "https://img.shields.io/github/license/selimfirat/pysad?style=flat-square&label=license&labelColor=0d1b22&color=00757a",
+    "https://img.shields.io/pypi/pyversions/pysad?style=flat-square&logo=python&logoColor=white&label=Python&labelColor=0d1b22&color=00757a",
+    "https://img.shields.io/pypi/v/pysad?style=flat-square&logo=pypi&logoColor=white&label=PyPI&labelColor=0d1b22&color=00757a"
+  ],
+  "environment_variable_names": [],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {
+    ".mcp.json": {
+      "mcpServers": {
+        "pysad": {
+          "args": [],
+          "command": "pysad-mcp"
+        }
+      }
+    }
+  },
+  "project": "hermes",
+  "provenance_receipt": "generated/receipts/selimfirat-pysad.json",
+  "schema_version": 1,
+  "source_repository": "selimfirat/pysad",
+  "source_url": "https://github.com/selimfirat/pysad",
+  "status": "disabled_pending_review"
+}

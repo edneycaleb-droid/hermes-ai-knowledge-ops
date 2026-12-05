@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/bruc3van/dsh-market-pro",
+  "canonical_repository": "bruc3van/dsh-market-pro",
+  "canonical_url": "https://github.com/bruc3van/dsh-market-pro",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "master",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T02:02:26.701694Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "aa9483d2a605d66bc21b9a51719c50e8f966391754abfc8a513ac5972eabb046",
+  "sampled_file_digests": {
+    "LICENSE": "efac167f1256c70619d1313a3e676a20e7f479de120c314042744919cb2ade15",
+    "README.md": "08d513958869b5ef0426faf1a64439ccf064670eec9a031835b2bd9954f204f4",
+    "package.json": "855953a8031c8dcaef75ff60738d837b9b22761e1fc43a7c7a51767839fb885d"
+  },
+  "source_query": "topic:mcp-server language:typescript stars:>10"
+}

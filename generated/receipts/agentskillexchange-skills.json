@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/agentskillexchange/skills",
+  "canonical_repository": "agentskillexchange/skills",
+  "canonical_url": "https://github.com/agentskillexchange/skills",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T02:02:11.379513Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "c12ba70f45364542851a0e4373d79a43f836b7d03c35056978547fcc9075e900",
+  "sampled_file_digests": {
+    "LICENSE": "710723b91cfd15387184472df47f40cc4dd737d014038bdcfefe579a2a5c5181",
+    "README.md": "0f96b9c24b6181628e50cddbbc0b26772f8bb2432d18ca3cc32cca29e83031d8"
+  },
+  "source_query": "topic:mcp-server language:python stars:>10"
+}

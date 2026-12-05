@@ -1,0 +1,19 @@
+{
+  "api_url": "https://api.github.com/repos/ticoteam/tico",
+  "canonical_repository": "ticoteam/tico",
+  "canonical_url": "https://github.com/ticoteam/tico",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T02:01:47.368900Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "e3be1ac6d00ba7c29e4da16f207c685b95f67a855e0970165c5f1f4cd8c04dca",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "7cec49ea6c5e23b2208db8ef31d95a8d1dcc57efa48c039222c351116509f398",
+    "Dockerfile": "36bb5ef7e15829ada36c7383b6802529e785802fcc60bc68a42afb64cb6a772d",
+    "LICENSE": "5c7a5ccd847fcc285dda039e511ba013693fe979dfc5faee47f6fb59c7add337",
+    "README.md": "77f1ee424e218fa72d596bac182e367532b2a6e0baeb361ddea1dbe19a619f99",
+    "package.json": "4947c725cb881ca989ec0beee8faa57246682f347dd90bbb28666eebea739b46"
+  },
+  "source_query": "\"hermes agent\" skill in:name,description,readme"
+}

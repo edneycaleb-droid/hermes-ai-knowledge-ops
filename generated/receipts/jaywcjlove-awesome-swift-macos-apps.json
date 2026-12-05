@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/jaywcjlove/awesome-swift-macos-apps",
+  "canonical_repository": "jaywcjlove/awesome-swift-macos-apps",
+  "canonical_url": "https://github.com/jaywcjlove/awesome-swift-macos-apps",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T02:01:58.369200Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "e5ae4adcde83edbc8258be63ead033d01d8a83bc8e43ce7ac21ef4376f5f448e",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "d0273188eb53f9e30de6074f7ee3245e5bcee67504ee60ea353f24288c50504c",
+    "LICENSE": "5537d4d10b76b81b6e8dfd8b644480a4b1efa332fbb0cdb61126c5be781ef7b4"
+  },
+  "source_query": "\"model context protocol\" hermes in:name,description,readme"
+}
