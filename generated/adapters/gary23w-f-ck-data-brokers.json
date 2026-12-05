@@ -1,0 +1,60 @@
+{
+  "categories": [
+    "mcp_server",
+    "memory",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "mcp",
+      "python"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://agent.garrettstimpson.ca/discord",
+    "https://agent.garrettstimpson.ca/remove",
+    "https://cppa.ca.gov/data_broker_registry/",
+    "https://dfr.oregon.gov/business/licensing/data-broker-registry",
+    "https://github.com/gary23w/f-ck_data_brokers",
+    "https://github.com/gary23w/f-ck_data_brokers/actions/workflows/tests.yml",
+    "https://github.com/gary23w/f-ck_data_brokers/actions/workflows/tests.yml/badge.svg",
+    "https://github.com/gary23w/f-ck_data_brokers/blob/main/",
+    "https://github.com/gary23w/f-ck_data_brokers/blob/main/policy.md",
+    "https://github.com/gary23w/f-ck_data_brokers/commits/main",
+    "https://github.com/gary23w/f-ck_data_brokers/forks",
+    "https://github.com/gary23w/f-ck_data_brokers/issues",
+    "https://github.com/gary23w/f-ck_data_brokers/stargazers",
+    "https://glama.ai/mcp/servers/gary23w/f-ck_data_brokers",
+    "https://glama.ai/mcp/servers/gary23w/f-ck_data_brokers/badges/score.svg",
+    "https://img.shields.io/badge/Discord-Join%20Agent%20Garrett-5865F2?logo=discord&logoColor=white",
+    "https://img.shields.io/github/forks/gary23w/f-ck_data_brokers?style=flat",
+    "https://img.shields.io/github/last-commit/gary23w/f-ck_data_brokers",
+    "https://img.shields.io/github/license/gary23w/f-ck_data_brokers",
+    "https://img.shields.io/github/stars/gary23w/f-ck_data_brokers?style=flat",
+    "https://privacy.ca.gov/drop/",
+    "https://texas-sos.appianportalsgov.com/data-broker-registry",
+    "https://www.python.org/downloads/"
+  ],
+  "environment_variable_names": [],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "hermes",
+  "provenance_receipt": "generated/receipts/gary23w-f-ck-data-brokers.json",
+  "schema_version": 1,
+  "source_repository": "gary23w/f-ck_data_brokers",
+  "source_url": "https://github.com/gary23w/f-ck_data_brokers",
+  "status": "disabled_pending_review"
+}

@@ -5,14 +5,14 @@
   "collection_method": "GitHub REST API GET only",
   "default_branch": "main",
   "executed_upstream_code": false,
-  "fetched_at": "2026-07-29T00:07:01.100470Z",
+  "fetched_at": "2026-12-05T02:02:28.611264Z",
   "installed_upstream_dependencies": false,
-  "metadata_digest": "ecaf947fd564105a82668aa7aa3d622c11f36a5d77b26058964fcc1d4e0d0fb9",
+  "metadata_digest": "f8a62097659186cea853a8608ada5b5c4835c8878f29d0e2fa70cf4cc173bc1f",
   "sampled_file_digests": {
     "LICENSE": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
-    "README.md": "b242f3db896e497f28198e5e6d817ac9b273417f96ee226648bbc9cd5a5d9869",
-    "package.json": "c933906d4f95e2ed899f00873673af3ec317017933245684b185e361d25eff31",
-    "server.json": "cf8319e7018fb254417fe6f94a97792a46a3c46d9ff0c96629e5251c5d03dbc0"
+    "README.md": "5007e5b1fff218f471cd2ef359dcd01629f96c167b242a0bf9966f002576fd11",
+    "package.json": "1de53ac8c7cddcc3c9c398bd1ae917c3033847d53b9cf0819e5d283e4fe5b983",
+    "server.json": "b303af4b782de79aaba3e043b239b589b550fc4098233b25c37bcbb54c91a09a"
   },
   "source_query": "topic:mcp-server language:typescript stars:>10"
 }

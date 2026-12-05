@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/Rusty-Mill/rusty-remind-me",
+  "canonical_repository": "Rusty-Mill/rusty-remind-me",
+  "canonical_url": "https://github.com/Rusty-Mill/rusty-remind-me",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T02:02:04.726425Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "0cdbbc0a226a95c4d13ada1acbb367219de62fdc2747047e8dcdeff85e265889",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "5a79c53841587dff88eeb7f38fcfaa17f551a8a5d4d9fe05ad867e569f053df3",
+    ".mcp.json": "aadf0be7fc4a818d763c031a7427394de8e37c69c86df186ecbb630f66b80639",
+    "README.md": "242e7665df88780755dba086e3f4517ba9f4fceea6a9fb14e65d60495bb295f2"
+  },
+  "source_query": "\"model context protocol\" hermes in:name,description,readme"
+}

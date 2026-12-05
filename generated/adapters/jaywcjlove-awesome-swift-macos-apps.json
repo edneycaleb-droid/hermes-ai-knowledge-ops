@@ -1,0 +1,37 @@
+{
+  "categories": [
+    "uncategorized"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [],
+    "targets_matched": []
+  },
+  "documented_https_endpoints": [
+    "https://github.com/jaywcjlove/awesome-swift-macos-apps",
+    "https://github.com/jaywcjlove/idoc",
+    "https://registry.npmjs.org",
+    "https://t.me/s/AwesomeMacApps",
+    "https://wangchujiang.com/#/app",
+    "https://wangchujiang.com/#/projects",
+    "https://wangchujiang.com/#/sponsor",
+    "https://wangchujiang.com/awesome-swift-macos-apps/"
+  ],
+  "environment_variable_names": [
+    "GITHUB_TOKEN"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "hermes",
+  "provenance_receipt": "generated/receipts/jaywcjlove-awesome-swift-macos-apps.json",
+  "schema_version": 1,
+  "source_repository": "jaywcjlove/awesome-swift-macos-apps",
+  "source_url": "https://github.com/jaywcjlove/awesome-swift-macos-apps",
+  "status": "disabled_pending_review"
+}

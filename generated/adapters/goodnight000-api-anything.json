@@ -1,0 +1,133 @@
+{
+  "categories": [
+    "api",
+    "mcp_server",
+    "plugin",
+    "skill",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse",
+      "stdio"
+    ],
+    "targets_matched": [
+      "hermes",
+      "mcp",
+      "typescript"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://api-anything-registry.forth-site.workers.dev",
+    "https://api.star-history.com/chart?repos=goodnight000/api-anything&type=date&legend=bottom-right",
+    "https://api.star-history.com/chart?repos=goodnight000/api-anything&type=date&theme=dark&legend=bottom-right",
+    "https://charleszheng.com",
+    "https://cursor.com/deeplink/mcp-install-dark.svg",
+    "https://cursor.com/install-mcp?name=api-anything&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsImFwaS1hbnl0aGluZyIsIm1jcCJdfQ%3D%3D",
+    "https://getforth.co",
+    "https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/browser-automation--web-scraping.md",
+    "https://github.com/gitleaks/gitleaks/releases/download/v$",
+    "https://github.com/goodnight000/api-anything",
+    "https://github.com/goodnight000/api-anything.git",
+    "https://github.com/goodnight000/api-anything/actions/workflows/ci.yml",
+    "https://github.com/goodnight000/api-anything/actions/workflows/ci.yml/badge.svg",
+    "https://github.com/goodnight000/api-anything/issues",
+    "https://github.com/goodnight000/api-anything/issues/new/choose",
+    "https://glama.ai/mcp/servers/goodnight000/api-anything",
+    "https://glama.ai/mcp/servers/goodnight000/api-anything/badges/score.svg",
+    "https://img.shields.io/badge/Install%20in-VS%20Code-0098FF?logo=visualstudiocode&logoColor=white",
+    "https://img.shields.io/badge/license-MIT-3987e5",
+    "https://img.shields.io/badge/node-%E2%89%A5%2022.13-3c873a?logo=nodedotjs&logoColor=white",
+    "https://img.shields.io/badge/shared%20catalog-live-2a78d6",
+    "https://img.shields.io/npm/dw/api-anything?color=cb3837&logo=npm&logoColor=white",
+    "https://img.shields.io/npm/v/api-anything?color=cb3837&logo=npm&logoColor=white",
+    "https://lobste.rs/domains/",
+    "https://phiresky.github.io/blog/2021/hosting-sqlite-databases-on-github-pages/",
+    "https://raw.githubusercontent.com/goodnight000/api-anything/main/docs/media/logo.svg",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.goodnight000/api-anything",
+    "https://registry.npmjs.org",
+    "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "https://vscode.dev/redirect/mcp/install?name=api-anything&config=%7B%22type%22%3A%22stdio%22%2C%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22-y%22%2C%22api-anything%22%2C%22mcp%22%5D%7D",
+    "https://www.linkedin.com/in/charles-zheng-3234211aa",
+    "https://www.npmjs.com/package/api-anything",
+    "https://www.star-history.com/?repos=goodnight000/api-anything&type=date&legend=bottom-right",
+    "https://x.com/Charles_Zheng00"
+  ],
+  "environment_variable_names": [
+    "HOST",
+    "URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {
+    "server.json": {
+      "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+      "description": "Call websites as APIs: a shared catalog of operations learned from each site's own requests.",
+      "icons": [
+        {
+          "mimeType": "image/svg+xml",
+          "sizes": [
+            "any"
+          ],
+          "src": "https://raw.githubusercontent.com/goodnight000/api-anything/main/docs/media/logo.svg"
+        }
+      ],
+      "name": "io.github.goodnight000/api-anything",
+      "packages": [
+        {
+          "environmentVariables": [
+            {
+              "description": "Directory for learned sites, sessions and settings. Defaults to ~/.api-anything.",
+              "format": "filepath",
+              "isRequired": false,
+              "name": "API_ANYTHING_HOME"
+            },
+            {
+              "description": "Chromium browser used to learn sites and for the browser tier, by name (brave) or path. Defaults to Google Chrome.",
+              "format": "string",
+              "isRequired": false,
+              "name": "API_ANYTHING_BROWSER"
+            }
+          ],
+          "identifier": "api-anything",
+          "packageArguments": [
+            {
+              "type": "positional",
+              "value": "mcp"
+            }
+          ],
+          "registryBaseUrl": "https://registry.npmjs.org",
+          "registryType": "npm",
+          "runtimeHint": "npx",
+          "transport": {
+            "type": "stdio"
+          },
+          "version": "0.6.1"
+        }
+      ],
+      "repository": {
+        "id": "1390721556",
+        "source": "github",
+        "url": "https://github.com/goodnight000/api-anything"
+      },
+      "title": "API Anything",
+      "version": "0.6.1",
+      "websiteUrl": "https://api-anything-registry.forth-site.workers.dev"
+    }
+  },
+  "project": "hermes",
+  "provenance_receipt": "generated/receipts/goodnight000-api-anything.json",
+  "schema_version": 1,
+  "source_repository": "goodnight000/api-anything",
+  "source_url": "https://github.com/goodnight000/api-anything",
+  "status": "disabled_pending_review"
+}

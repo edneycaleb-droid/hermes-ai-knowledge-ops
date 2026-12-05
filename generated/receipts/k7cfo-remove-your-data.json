@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/k7cfo/remove-your-data",
+  "canonical_repository": "k7cfo/remove-your-data",
+  "canonical_url": "https://github.com/k7cfo/remove-your-data",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "master",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T02:02:42.836824Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "51867e275ea08884e0c7ebb709eac6b27f8ec214ec8d6c03950240eb87bf6cad",
+  "sampled_file_digests": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "README.md": "2af5d53e9026478fb9c705a02ce91329535de958abd655be852377f4c7489bf5",
+    "pyproject.toml": "7dd90a208de749876169f9c454d824a189a74f5e3542df4b1a7802cdb65de0af"
+  },
+  "source_query": "\"agent skill\" topic:ai-agent stars:>10"
+}

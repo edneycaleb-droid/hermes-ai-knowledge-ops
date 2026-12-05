@@ -1,0 +1,18 @@
+{
+  "api_url": "https://api.github.com/repos/Kigenka/shokai",
+  "canonical_repository": "Kigenka/shokai",
+  "canonical_url": "https://github.com/Kigenka/shokai",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T02:01:51.571158Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "a20e819383213124b7a9e72cc0dc9a8c19257349b6a4585c7c6d6744ee549090",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "88521aeacc4b5705cd4b4c61da245c129124d4d6da35653b0100f68bfaa12e5b",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "README.md": "fb3141a07cffe22c829d4b7d70581bc3d92441ad2a40d085c40498008ebdb4ae",
+    "package.json": "2f8a86e93725f5bfbade467f9523047bfbe685a89d03f0a49aa6a92a62f3a175"
+  },
+  "source_query": "\"hermes agent\" skill in:name,description,readme"
+}

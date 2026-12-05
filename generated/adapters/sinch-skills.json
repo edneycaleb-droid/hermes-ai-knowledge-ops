@@ -1,0 +1,46 @@
+{
+  "categories": [
+    "agent",
+    "plugin",
+    "skill",
+    "tool"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "mcp",
+      "python",
+      "typescript"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://dashboard.sinch.com",
+    "https://developers.sinch.com",
+    "https://github.com/sinch/sinch-plugins/",
+    "https://sinch.com",
+    "https://sinch.com/legal/terms-and-conditions/other-sinch-terms-conditions/sinch-engage/sinch-engage-terms/",
+    "https://sinch.com/legal/terms-and-conditions/other-sinch-terms-conditions/terms-of-service/*",
+    "https://sinch.com/legal/terms-and-conditions/other-sinch-terms-conditions/terms-of-service/?utm_source=GitHub&utm_medium=sinch_skills_repo",
+    "https://skills.sh/"
+  ],
+  "environment_variable_names": [],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "hermes",
+  "provenance_receipt": "generated/receipts/sinch-skills.json",
+  "schema_version": 1,
+  "source_repository": "sinch/skills",
+  "source_url": "https://github.com/sinch/skills",
+  "status": "disabled_pending_review"
+}

@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/archestra-ai/archestra",
+  "canonical_repository": "archestra-ai/archestra",
+  "canonical_url": "https://github.com/archestra-ai/archestra",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T02:02:20.192426Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "930b0eab28d98bca84cceb0e5d7c6d99ea69bfcb778f471480b3f8ae935997a9",
+  "sampled_file_digests": {
+    "LICENSE.md": "ccd1dabe9c1c90f82e26ec23ef6c04bc152c992f3d348878c4c8aaf9ae94b819",
+    "README.md": "eb4bdf724e02a382819ee0cf71c3634ad1a9f451622bba01045ffda4722fb328"
+  },
+  "source_query": "topic:mcp-server language:typescript stars:>10"
+}

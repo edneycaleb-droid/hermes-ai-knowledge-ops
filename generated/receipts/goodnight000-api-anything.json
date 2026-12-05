@@ -1,0 +1,19 @@
+{
+  "api_url": "https://api.github.com/repos/goodnight000/api-anything",
+  "canonical_repository": "goodnight000/api-anything",
+  "canonical_url": "https://github.com/goodnight000/api-anything",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T02:02:24.345972Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "473d2d48f43675db161d11a28bdc04d4f371067cbeca069a873938f8d4f4ee8e",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "1413fa34ff42e98523e4d3d5821e14b3cc272a809b34c87c7380adf40e45f110",
+    "LICENSE": "9c57c501762e9acf850474f081cdd44914f8820f0ca0099d54f8754109a47999",
+    "README.md": "cb26846cfa8b7a55729f2dc05fa33909f142793c862b3a0fc282388847f8f06d",
+    "package.json": "5c069d3fe820278bca7add87b84c27a71072d858891a08a13721485f2a4a1415",
+    "server.json": "062bfc299e69a4960b42d92221f6428b430da86c6f40a2f66b9db2a483829f4d"
+  },
+  "source_query": "topic:mcp-server language:typescript stars:>10"
+}

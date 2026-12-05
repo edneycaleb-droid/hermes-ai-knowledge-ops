@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/sinch/skills",
+  "canonical_repository": "sinch/skills",
+  "canonical_url": "https://github.com/sinch/skills",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T02:02:40.636097Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "f6b7c73035c91560e251f23bb307c57a6960d2de46efb687a6efa2e8bb280622",
+  "sampled_file_digests": {
+    "LICENSE": "d94e80d7ac3113afd8d9058ab5cb33b0c9d76d39a232c32cef7032e6bed3589c",
+    "README.md": "36f0f4e316a5e8da358af121b72c9cebff2618520dd7a0cb357b9bfe5d331532"
+  },
+  "source_query": "\"agent skill\" topic:ai-agent stars:>10"
+}

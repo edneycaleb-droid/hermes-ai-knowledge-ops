@@ -1,0 +1,81 @@
+{
+  "categories": [
+    "agent",
+    "mcp_server",
+    "skill",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "mcp",
+      "python"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://cppa.ca.gov/webapplications/complaint",
+    "https://easyoptouts.com/pricing",
+    "https://github.com/k7cfo",
+    "https://github.com/k7cfo/remove-your-data",
+    "https://github.com/k7cfo/remove-your-data/actions/workflows/qa.yml",
+    "https://github.com/k7cfo/remove-your-data/issues",
+    "https://github.com/k7cfo/remove-your-data/issues/21",
+    "https://github.com/k7cfo/remove-your-data/stargazers",
+    "https://help.joindeleteme.com/hc/en-us/articles/26605377008531-How-much-does-a-DeleteMe-Subscription-cost",
+    "https://img.shields.io/badge/LICENSE-Apache--2.0-0EA5E9?style=for-the-badge",
+    "https://img.shields.io/badge/PRESS_KIT-PROMO_PACK_%26_X_COPY-38BDF8?style=for-the-badge",
+    "https://img.shields.io/badge/PRICE-$0_FOREVER_",
+    "https://img.shields.io/badge/WATCH-11.5_MIN_WALKTHROUGH-F59E0B?style=for-the-badge",
+    "https://img.shields.io/badge/WEBSITE-removeyourdata.app-00F5A0?style=for-the-badge&labelColor=070B12",
+    "https://img.shields.io/badge/family_&_friends-up_to_12_people_$0_extra-0F172A?style=flat-square&labelColor=38BDF8",
+    "https://img.shields.io/badge/local_vault-SQLite_chmod_600_",
+    "https://img.shields.io/badge/works_with-Grok_Bot_%7C_Claude_Code_%7C_Codex_%7C_Cursor_%7C_ChatGPT-0F172A?style=flat-square&labelColor=10B981",
+    "https://img.shields.io/github/actions/workflow/status/k7cfo/remove-your-data/qa.yml?style=for-the-badge&label=QA",
+    "https://img.shields.io/github/stars/k7cfo/remove-your-data?style=for-the-badge&color=F59E0B",
+    "https://incogni.com/pricing",
+    "https://joindeleteme.com/pricing/",
+    "https://k7cfo.github.io/remove-your-data/press-kit.html",
+    "https://k7cfo.github.io/remove-your-data/watch-feature.html",
+    "https://k7cfo.github.io/remove-your-data/watch.html",
+    "https://mcp.serpapi.com/mcp",
+    "https://privacy.ca.gov/drop/",
+    "https://privacybee.com/pricing/",
+    "https://removeyourdata.app",
+    "https://removeyourdata.app/press-kit",
+    "https://serpapi.com/manage-api-key",
+    "https://serpapi.com/users/sign_up",
+    "https://www.aura.com/pricing",
+    "https://www.consumerreports.org/electronics/personal-information/services-that-delete-data-from-people-search-sites-review-a2705843415/",
+    "https://www.kanary.com/blog/2026-product-brief",
+    "https://www.kanary.com/pricing-individual",
+    "https://www.optery.com/pricing/",
+    "https://www.spokeo.com/",
+    "https://x.ai/bot/zDwvcgFqUS8825GmUGg7F",
+    "https://x.com/Ask_Nick",
+    "https://x.com/Ask_Nick/status/2121282617408700478"
+  ],
+  "environment_variable_names": [
+    "SERPAPI_API_KEY",
+    "URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "hermes",
+  "provenance_receipt": "generated/receipts/k7cfo-remove-your-data.json",
+  "schema_version": 1,
+  "source_repository": "k7cfo/remove-your-data",
+  "source_url": "https://github.com/k7cfo/remove-your-data",
+  "status": "disabled_pending_review"
+}

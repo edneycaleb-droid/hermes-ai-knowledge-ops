@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/gary23w/f-ck_data_brokers",
+  "canonical_repository": "gary23w/f-ck_data_brokers",
+  "canonical_url": "https://github.com/gary23w/f-ck_data_brokers",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T02:02:13.442025Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "c6cd4044dd946665ddb22f5fb9da0dbc2f113dd722fa5cbbaf0100ee99b4e73a",
+  "sampled_file_digests": {
+    "LICENSE": "5aeb53d2573a073023cbf5243df707bc232f89a65631203ec31ba13f9dfcfa1f",
+    "README.md": "64b66246277b298572572922ac3e1a4bfb781f77a4191c811e626b15ddeb562c",
+    "pyproject.toml": "21f82e530afa418131da7e6defaf7432e1de4d81e61be27c825414a578938dff"
+  },
+  "source_query": "topic:mcp-server language:python stars:>10"
+}

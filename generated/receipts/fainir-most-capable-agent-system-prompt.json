@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/fainir/most-capable-agent-system-prompt",
+  "canonical_repository": "fainir/most-capable-agent-system-prompt",
+  "canonical_url": "https://github.com/fainir/most-capable-agent-system-prompt",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T02:01:49.377377Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "7f19a8190175549c710a8f7b73b5469727db75ea7cea0a54edb255d0db817065",
+  "sampled_file_digests": {
+    "LICENSE": "b705634d37ee9bfa8649009c7b6aa5efc58386c0d7bc8fe483abf7a7c4bfcfdd",
+    "README.md": "d64e8553be8e9b6b242953af36fc993639473322ea6e3af122a199a114abc1e2"
+  },
+  "source_query": "\"hermes agent\" skill in:name,description,readme"
+}

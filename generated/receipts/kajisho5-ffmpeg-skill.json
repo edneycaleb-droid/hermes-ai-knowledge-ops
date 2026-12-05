@@ -1,0 +1,19 @@
+{
+  "api_url": "https://api.github.com/repos/kajisho5/ffmpeg-skill",
+  "canonical_repository": "kajisho5/ffmpeg-skill",
+  "canonical_url": "https://github.com/kajisho5/ffmpeg-skill",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-05T02:02:15.587737Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "b29cd7f8e325e4badd4ae626b10d33e9537e97a26c09ad65a672fcd0a9d987f0",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "b9ef8ad925a47cd136b2c29260d20941ebb8db0a7ec1414aa7bcef5cbbbeaa7d",
+    "LICENSE": "7522b29e4d6e90f2a8fab15f07d224b1064c70692a872be9996ac1a88cf474e9",
+    "README.md": "40f3674648b3cc552c97655a545c5be5de155bf502220ea02ea17174b4457ff6",
+    "package.json": "20b46601271535b16cfb8dfba60daa34180ef94116b64382afd1a35b6ec777ba",
+    "server.json": "ebed96942e9edb927b34e5e1471154941824a9fdabde8b48af265bd758176c6f"
+  },
+  "source_query": "topic:mcp-server language:python stars:>10"
+}
