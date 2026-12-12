@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/369isme/AkunHub",
+  "canonical_repository": "369isme/AkunHub",
+  "canonical_url": "https://github.com/369isme/AkunHub",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-12T09:24:45.665998Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "147b243ec662080ae9948ae3ef691f2b45fe3667b85ee7687897ee86d4708848",
+  "sampled_file_digests": {
+    "README.md": "3749764469bc6adc5b4d8438318908c4875996c5dab3a957015dc97a0f97e9a2",
+    "package.json": "e1f221920ece1bf78e4a6f5cd10cd416e2e7cd1f8167ec45cd319ff2360b6d05"
+  },
+  "source_query": "\"hermes agent\" skill in:name,description,readme"
+}

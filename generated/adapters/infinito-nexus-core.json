@@ -1,0 +1,88 @@
+{
+  "categories": [
+    "agent",
+    "api",
+    "mcp_server",
+    "memory",
+    "plugin",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node",
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "hermes",
+      "mcp",
+      "openai-compatible"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://about.gitea.com/",
+    "https://about.gitlab.com/",
+    "https://baserow.io/",
+    "https://bigbluebutton.org/",
+    "https://bsky.social/",
+    "https://business.adobe.com/products/commerce/magento/open-source.html",
+    "https://buymeacoffee.com/kevinveenbirkenbach",
+    "https://castling.club/",
+    "https://checkmk.com/",
+    "https://code.claude.com/",
+    "https://cursor.com/",
+    "https://cybermaster.space",
+    "https://decidim.org/",
+    "https://distribution.github.io/distribution/",
+    "https://docs.litellm.ai/",
+    "https://docs.searxng.org/",
+    "https://ejabberd.im/",
+    "https://erpnext.com/",
+    "https://fastapi.tiangolo.com/",
+    "https://fed.brid.gy/",
+    "https://flowiseai.com/",
+    "https://framatube.org/w/2mtugeJXaihsQnTHVWHf2E",
+    "https://framatube.org/w/cX4KAPLTwha6hzLZ5xePGZ",
+    "https://friendi.ca/",
+    "https://github.com/LibreTranslate/LTEngine",
+    "https://github.com/actions/runner",
+    "https://github.com/ckolderup/postmarks",
+    "https://github.com/coturn/coturn",
+    "https://github.com/defnull/fediwall",
+    "https://github.com/earendil-works/pi",
+    "https://github.com/intel/media-driver",
+    "https://github.com/kevinveenbirkenbach/colorscheme-generator/archive/refs/tags/v0.3.0.zip",
+    "https://github.com/lyqht/mini-qr",
+    "https://github.com/microsoft/vscode",
+    "https://github.com/openai/codex",
+    "https://github.com/social-home-io/socialhome",
+    "https://github.com/sponsors/kevinveenbirkenbach",
+    "https://gohugo.io/",
+    "https://hermes-agent.nousresearch.com/",
+    "https://huggingface.co/convaiinnovations/laya"
+  ],
+  "environment_variable_names": [
+    "APT_UBUNTU_PORTS_MIRRORS",
+    "INFINITO_APT_UBUNTU_PORTS_MIRRORS",
+    "SUPPORT",
+    "URL",
+    "YOURLS"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "hermes",
+  "provenance_receipt": "generated/receipts/infinito-nexus-core.json",
+  "schema_version": 1,
+  "source_repository": "infinito-nexus/core",
+  "source_url": "https://github.com/infinito-nexus/core",
+  "status": "disabled_pending_review"
+}

@@ -1,0 +1,19 @@
+{
+  "api_url": "https://api.github.com/repos/infinito-nexus/core",
+  "canonical_repository": "infinito-nexus/core",
+  "canonical_url": "https://github.com/infinito-nexus/core",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-12T09:25:10.110497Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "dae06a0a749ed01de167276a73543f5d1b8860efce40cce1f836ecece6d140b2",
+  "sampled_file_digests": {
+    "Dockerfile": "3bcfaa065c58a6b667c36d9043354ceedd4a3cb7ee702f6a9993e2ff41f82014",
+    "LICENSE.md": "e8520bcf97bf7f30f324f2d1c57b81195cfc76a840bdcb68226b8013f1ef668d",
+    "README.md": "11248a1331d8be4147adb0b53cffe25f81912af0e6889df26954e7d30083c17b",
+    "package.json": "9e34c5223a6cd16cb5e0fc9bb1e5bd77464b1223fcc91dd5b727a77840fbaf7d",
+    "pyproject.toml": "68946fbdb626247a2e7e9c8379a0797008be70e001fce71d253b7b17576519ab"
+  },
+  "source_query": "\"model context protocol\" hermes in:name,description,readme"
+}
