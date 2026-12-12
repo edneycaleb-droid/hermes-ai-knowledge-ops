@@ -1,0 +1,18 @@
+{
+  "api_url": "https://api.github.com/repos/understudylabs/usagectl",
+  "canonical_repository": "understudylabs/usagectl",
+  "canonical_url": "https://github.com/understudylabs/usagectl",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-12T09:24:42.270410Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "f05a247d916d13936e5facde1c7e3fc46d398cdb79be042a87d87bde9602e5cb",
+  "sampled_file_digests": {
+    ".github/workflows/test.yml": "598f6d13a77405ccf607a573f1377786c536f08378450f88c8c19126f227a29f",
+    "LICENSE": "4a224eefe3da28dd19727439bb305e617a40066314fc8e3c4391c7504195a14a",
+    "README.md": "9dcb3f5adcf4e715b3e2eae6ee35ea0d8a6349faafc71dc8c47dab59748a74ab",
+    "pyproject.toml": "6f3001e467697d3c3d8b6580ebf0ae5b9d77d428c543b0559693623062a699c3"
+  },
+  "source_query": "\"hermes agent\" skill in:name,description,readme"
+}

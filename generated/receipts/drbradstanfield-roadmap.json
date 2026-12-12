@@ -1,0 +1,20 @@
+{
+  "api_url": "https://api.github.com/repos/DrBradStanfield/roadmap",
+  "canonical_repository": "DrBradStanfield/roadmap",
+  "canonical_url": "https://github.com/DrBradStanfield/roadmap",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-12T09:25:51.395012Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "be8c49b44b56a2da6d3b316806ecf289fcf367d6a4776d10a3cceb4f8fb8f828",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "ec34a98160c6dac3e60cb08fa064f7f13c33a47c0da1a110f976c5d84b626e2a",
+    "Dockerfile": "a400ef230384ec7f57ba4846c9575d1577153908f0487e48cc93a489264c3418",
+    "LICENSE": "46bfdcc9bca9c1a10317f141f8684151a91f252c403932f9ca9a78e3972970c5",
+    "README.md": "d1692df89fd26b57f36fb8822a02c9d648ac19b9c8758221e6aa5263f61a5694",
+    "package.json": "0ba958c8798feccdbc172fa43e85226250ba731a7c9a4eec45f264785d15fced",
+    "server.json": "0a4de49b86ab98ee2e556ccb7e73b40fac6b9c77aacf56c429e99c3c4545f7e0"
+  },
+  "source_query": "topic:mcp-server language:typescript stars:>10"
+}

@@ -1,0 +1,48 @@
+{
+  "categories": [
+    "agent",
+    "mcp_server",
+    "memory",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "mcp"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://app.n8n.cloud",
+    "https://github.com/369isme/AkunHub",
+    "https://istanavirtual.my.id/",
+    "https://nodejs.org",
+    "https://www.google.com/chrome/"
+  ],
+  "environment_variable_names": [
+    "ANTHROPIC_API_KEY",
+    "ANTHROPIC_BASE_URL",
+    "OPENAI_API_KEY",
+    "OPENAI_BASE_URL",
+    "URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "hermes",
+  "provenance_receipt": "generated/receipts/369isme-akunhub.json",
+  "schema_version": 1,
+  "source_repository": "369isme/AkunHub",
+  "source_url": "https://github.com/369isme/AkunHub",
+  "status": "disabled_pending_review"
+}

@@ -1,0 +1,15 @@
+{
+  "api_url": "https://api.github.com/repos/ai-boost/awesome-harness-engineering",
+  "canonical_repository": "ai-boost/awesome-harness-engineering",
+  "canonical_url": "https://github.com/ai-boost/awesome-harness-engineering",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-12T09:24:56.373990Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "4e15dc322862654049c34f31bf4f39cbcb6cc8eb1ac79fd6f10545f247d4bbf6",
+  "sampled_file_digests": {
+    "LICENSE": "99bddd278cd07d4a45df5665ae18e33449dbc2693c231dbcd8a7c71537c43eea"
+  },
+  "source_query": "\"model context protocol\" hermes in:name,description,readme"
+}

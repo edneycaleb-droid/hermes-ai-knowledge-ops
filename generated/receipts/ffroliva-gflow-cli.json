@@ -1,0 +1,20 @@
+{
+  "api_url": "https://api.github.com/repos/ffroliva/gflow-cli",
+  "canonical_repository": "ffroliva/gflow-cli",
+  "canonical_url": "https://github.com/ffroliva/gflow-cli",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "develop",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-12T09:25:30.916039Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "a44723aa43baad30689d26f03b59f58ee5f5a3ce9810c26e963a6249a4d070a4",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "f849c385c70fb469706826f5ca1c0263b992a589b2d0db70fc843a7a3f6812d4",
+    "LICENSE": "4572ac5b54492aebada6f0791732645401a6b97996dca1e98c44ce2bcd11d93a",
+    "README.md": "f72f99697b63bc872aede93423b78398b15cb7bff9c989dc702f74b287e3f593",
+    "docker-compose.yml": "4793eb3ecec484d9ac51dd0833b536acbfea3bf76a371c547b0653d04ea3f234",
+    "pyproject.toml": "1ed6822261746df8fea53183fe73ac9ef910f1e79acf1b4a24d39dc2d4f60830",
+    "server.json": "ebbd084060f75ec0b04c9bfdbd0c9c7194cd94839eccb3e7796a0c5deeadc5e5"
+  },
+  "source_query": "topic:mcp-server language:python stars:>10"
+}

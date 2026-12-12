@@ -1,0 +1,18 @@
+{
+  "api_url": "https://api.github.com/repos/BeerCanLabs/agent-factory",
+  "canonical_repository": "BeerCanLabs/agent-factory",
+  "canonical_url": "https://github.com/BeerCanLabs/agent-factory",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-12T09:24:59.740456Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "70dc7b7e08092ca6c15a1e5f6676f3d5bd4ae8d2b3ebf2d020a87038d69594b4",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "d64fcf9d5ff90c0e594c40786bb8df3fa908e7d3072e6deb5bd38899a8a4f8f2",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "README.md": "1a0d9cdf1ff5e035a1661f2ce91ddb6bba3f780746b999ec13e2421d16dd4d70",
+    "package.json": "0c3f2a9ac0e8f128ce17f1ae6fffa0115afb52ac1e7896451e370284b3ce459b"
+  },
+  "source_query": "\"model context protocol\" hermes in:name,description,readme"
+}

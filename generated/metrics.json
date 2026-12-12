@@ -37,10 +37,10 @@
     }
   },
   "decisions": {
-    "blocked": 6,
-    "candidate": 7,
+    "blocked": 8,
+    "candidate": 10,
     "rejected": 1,
-    "review": 16
+    "review": 11
   },
   "safety": {
     "auto_merged": false,

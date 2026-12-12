@@ -1,0 +1,15 @@
+{
+  "api_url": "https://api.github.com/repos/krot3232/awesome-beam",
+  "canonical_repository": "krot3232/awesome-beam",
+  "canonical_url": "https://github.com/krot3232/awesome-beam",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-12T09:24:52.978729Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "dfa2519c5a8e8405e3c5154955ebf71ad057f8a282aa8f7a627e919cb57b7ed1",
+  "sampled_file_digests": {
+    "README.md": "04f96623395a502214287612fe467067178164ab2ca00e5de7c80119fb9c52a6"
+  },
+  "source_query": "\"model context protocol\" hermes in:name,description,readme"
+}
