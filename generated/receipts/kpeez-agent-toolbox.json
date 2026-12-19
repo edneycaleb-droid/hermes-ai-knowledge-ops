@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/kpeez/agent-toolbox",
+  "canonical_repository": "kpeez/agent-toolbox",
+  "canonical_url": "https://github.com/kpeez/agent-toolbox",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:39:14.429513Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "3d9642f38bbf80d73eaa2d73696445229214eda1366af838c0486b646c0f6470",
+  "sampled_file_digests": {
+    "LICENSE": "e327a06d18a06c1058c6b4f2a6cc8baf451328441e80456dcab386e2fe5becd0",
+    "README.md": "39ee6ef7f6caab679ad01b2417f69f6911f23a80fda50a4d00e1618f46edee96"
+  },
+  "source_query": "\"hermes agent\" skill in:name,description,readme"
+}

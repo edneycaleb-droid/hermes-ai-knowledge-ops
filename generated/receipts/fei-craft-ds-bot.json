@@ -1,0 +1,18 @@
+{
+  "api_url": "https://api.github.com/repos/Fei-Craft/DS-Bot",
+  "canonical_repository": "Fei-Craft/DS-Bot",
+  "canonical_url": "https://github.com/Fei-Craft/DS-Bot",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:39:27.419184Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "466cff1eef141e71561e9eca3dff9be6646866bb5420471bb39636b42a466a9c",
+  "sampled_file_digests": {
+    ".github/workflows/test.yml": "665aff9c1d8c8888e176087fe341ab031b834f62f0498fdf0c62a7ddce97a2b0",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "README.md": "0d9c4099fd16edb57261e36131ace8596426c6d58ad94edcd35d07d0365af322",
+    "docker-compose.yml": "50a34d7294714132961fcabd9833c7fa7a930c508671b063e9ef5bd16875c500"
+  },
+  "source_query": "\"hermes agent\" skill in:name,description,readme"
+}

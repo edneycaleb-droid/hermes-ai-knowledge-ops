@@ -1,0 +1,19 @@
+{
+  "api_url": "https://api.github.com/repos/takapi-s/cutline",
+  "canonical_repository": "takapi-s/cutline",
+  "canonical_url": "https://github.com/takapi-s/cutline",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:39:22.174212Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "2b7b2a217169b8142e2fdee15f74d9a6bb7eca1dacb3b94ca923303f4f412e56",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "ef15852babe6e576185d4403c47dc9de4393f280024256ad39904d2d79a463dd",
+    "LICENSE": "5a5b06c6c63849abbfb0ad8632b1bc1b6af019342432717dfec6af52fad4a55b",
+    "README.md": "34e1132635548068accbbca70c05f11fe5b951bd95004e61931506c8c839978b",
+    "package.json": "f4de291e97bb52c8f715daf753eec8a5f2652e62c1c31f93a628d5a5b9cef3a2",
+    "pyproject.toml": "755f93423c58e9c52a2e29e1eb9819864814bdb4aa4ee535586b997fb937e878"
+  },
+  "source_query": "\"hermes agent\" skill in:name,description,readme"
+}
