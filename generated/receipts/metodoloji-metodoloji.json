@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/metodoloji/metodoloji",
+  "canonical_repository": "metodoloji/metodoloji",
+  "canonical_url": "https://github.com/metodoloji/metodoloji",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:39:24.775851Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "3b4399a8f262dfa99b5c151a42874c229078b6f7703b01f3ada43074505c4e6e",
+  "sampled_file_digests": {
+    "LICENSE": "451fc976090ac36ab071e53b801cace52828ebd4c9a5a76cc6cfb32bbbc23314",
+    "README.md": "0692cea1460e4abdf1c25fd271fcdb73f5d80aae577f34e90eda25bac7ebfaf6",
+    "pyproject.toml": "17fcb58fabf1814b6813c2ddcf6144a1a30b538e511cb1386a01adb81814c5af"
+  },
+  "source_query": "\"hermes agent\" skill in:name,description,readme"
+}

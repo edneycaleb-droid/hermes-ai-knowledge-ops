@@ -1,0 +1,67 @@
+{
+  "categories": [
+    "memory",
+    "plugin",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "mcp"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://dsbot.app",
+    "https://esbuild.github.io/",
+    "https://ghcr.io/token?service=ghcr.io&scope=repository:$repo_lc:pull",
+    "https://ghcr.io/v2/$repo_lc/blobs/$cfg_digest",
+    "https://ghcr.io/v2/$repo_lc/manifests/$tag",
+    "https://github.com/AgentMemoryRepo/agentmemoryrepo",
+    "https://github.com/Fei-Craft/DS-Bot/releases/latest",
+    "https://github.com/NousResearch/Hermes-Bot-Mode",
+    "https://github.com/NousResearch/hermes-agent",
+    "https://github.com/badlogic/pi-mono",
+    "https://github.com/block/goose",
+    "https://github.com/deepseek-ai/deepseek-harness",
+    "https://github.com/google-gemini/gemini-cli",
+    "https://github.com/milind-soni/OpenMausBot",
+    "https://github.com/openai/codex",
+    "https://github.com/sst/opencode",
+    "https://github.com/tommy0103/obelisk",
+    "https://img.shields.io/badge/DSH-0.2.2--rc.5-4D6BFE",
+    "https://img.shields.io/badge/license-Apache_2.0-green",
+    "https://img.shields.io/badge/version-v0.4.14-blue",
+    "https://modelgo.ai/?utm_source=dsbot&utm_medium=sponsorship&utm_content=readme&campaign_id=dsbot&ad_group_id=readme",
+    "https://registry.npmjs.org/",
+    "https://your-endpoint.example"
+  ],
+  "environment_variable_names": [
+    "DEEPSEEK_API_KEY",
+    "DEEPSEEK_BASE_URL",
+    "DSH_HOST",
+    "DSH_LISTEN_PORT",
+    "DSH_TRUSTED_HOST",
+    "GH_TOKEN",
+    "RELAY_API_KEY"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "hermes",
+  "provenance_receipt": "generated/receipts/fei-craft-ds-bot.json",
+  "schema_version": 1,
+  "source_repository": "Fei-Craft/DS-Bot",
+  "source_url": "https://github.com/Fei-Craft/DS-Bot",
+  "status": "disabled_pending_review"
+}

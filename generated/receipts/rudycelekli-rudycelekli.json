@@ -1,0 +1,15 @@
+{
+  "api_url": "https://api.github.com/repos/rudycelekli/rudycelekli",
+  "canonical_repository": "rudycelekli/rudycelekli",
+  "canonical_url": "https://github.com/rudycelekli/rudycelekli",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:39:38.145489Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "77936d7e70b0927dc601856a28aa6646bf90a8ff2f3ab338e068b090f59d5df8",
+  "sampled_file_digests": {
+    "README.md": "dc92a4f2f11ebaf297755fc65fa44dad975c1c4d4a4984040f796b3144620495"
+  },
+  "source_query": "\"model context protocol\" hermes in:name,description,readme"
+}

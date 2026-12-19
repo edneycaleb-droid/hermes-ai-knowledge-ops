@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "agent",
+    "mcp_server",
+    "plugin",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "mcp"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://charivo.vercel.app/?character=mint",
+    "https://charivo.vercel.app/?character=twin",
+    "https://github.com/JayDev-27",
+    "https://github.com/JayDev-27/Hikari",
+    "https://github.com/anthropics/claude-code",
+    "https://github.com/openai/codex",
+    "https://github.com/zeikar",
+    "https://github.com/zeikar/charivo",
+    "https://github.com/zeikar/iki#readme",
+    "https://github.com/zeikar/iki.git",
+    "https://github.com/zeikar/iki/discussions/categories/show-and-tell",
+    "https://github.com/zeikar/iki/issues",
+    "https://github.com/zeikar/iki/issues/new",
+    "https://github.com/zeikar/iki/releases",
+    "https://img.shields.io/badge/License-MIT-blue.svg",
+    "https://img.shields.io/npm/v/@ikijs/engine?label=%40ikijs%2Fengine&color=cb3837&logo=npm",
+    "https://inochi2d.com/",
+    "https://www.live2d.com/en/sdk/license/",
+    "https://www.npmjs.com/package/@charivo/render-iki",
+    "https://www.npmjs.com/package/@ikijs/engine",
+    "https://x.com/Elyvsaya",
+    "https://x.com/Elyvsaya/status/2132086354037375119",
+    "https://x.com/Elyvsaya/status/2132863115691950364",
+    "https://x.com/memuringo7544",
+    "https://zeikar.dev/charivo/playground/",
+    "https://zeikar.dev/iki/",
+    "https://zeikar.dev/iki/editor/",
+    "https://zeikar.dev/iki/editor/?sample",
+    "https://zeikar.dev/iki/live2d-alternative/",
+    "https://zeikar.dev/iki/playground/",
+    "https://zeikar.dev/iki/playground/hero.iki"
+  ],
+  "environment_variable_names": [
+    "GEMINI_API_KEY"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "hermes",
+  "provenance_receipt": "generated/receipts/zeikar-iki.json",
+  "schema_version": 1,
+  "source_repository": "zeikar/iki",
+  "source_url": "https://github.com/zeikar/iki",
+  "status": "disabled_pending_review"
+}

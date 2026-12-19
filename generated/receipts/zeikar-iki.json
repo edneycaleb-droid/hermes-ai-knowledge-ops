@@ -1,0 +1,18 @@
+{
+  "api_url": "https://api.github.com/repos/zeikar/iki",
+  "canonical_repository": "zeikar/iki",
+  "canonical_url": "https://github.com/zeikar/iki",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:40:15.602132Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "166a2332b317f97492622684286d140df352a10c511c8d57ea66c95a86f6668e",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "59b816aa2400850bf17bc15ab9bba897f3f11fad508dad7e353ae10bfa88dd96",
+    "LICENSE": "37aa85d1101b357d8140be03cccc00db752bb5e07f4f651194d30bae2ca423f0",
+    "README.md": "df449e1bf8b9775414003878d06f305b334925bd0a5c5ab60cc46493e22aea3e",
+    "package.json": "c3c51cca66aff325337c9e81e8df3cb68b3a8e95d5156079d3114e9261a2fdf0"
+  },
+  "source_query": "topic:mcp-server language:typescript stars:>10"
+}

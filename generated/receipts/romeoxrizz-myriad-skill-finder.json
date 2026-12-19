@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/Romeoxrizz/myriad-skill-finder",
+  "canonical_repository": "Romeoxrizz/myriad-skill-finder",
+  "canonical_url": "https://github.com/Romeoxrizz/myriad-skill-finder",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:39:17.004336Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "eaa705e602c24784ec7ea7b29eaa12fff4e26af0aeeefaee0a406c0d1d09d53e",
+  "sampled_file_digests": {
+    "LICENSE": "c775115a1a94a4cbe6250626de3906b2850764b86b2acc15e141d8e0d0a1721f",
+    "README.md": "065f69454a80b398a0938a9225fc9545d9118491f32dd1d783f73d6091adfe4e"
+  },
+  "source_query": "\"hermes agent\" skill in:name,description,readme"
+}

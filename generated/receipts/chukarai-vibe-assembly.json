@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/ChukarAI/Vibe_Assembly",
+  "canonical_repository": "ChukarAI/Vibe_Assembly",
+  "canonical_url": "https://github.com/ChukarAI/Vibe_Assembly",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:39:40.865731Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "f8554053f1d88415da286ba8426003b450102e10c85ba147d5d895d531f9ef7b",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "3ac8a5f6e665fc9bdb0aa720cc31907dabc5597ee3b9aff8884aebef831dabcd",
+    "LICENSE": "45fb547273dedd75d51ad5860b729ac056a818918e07b270aae731bb63950c02",
+    "README.md": "0b0f877c07ca811debe168438ac57b595f694ec71c4339d45cefcd28f494ef00"
+  },
+  "source_query": "\"model context protocol\" hermes in:name,description,readme"
+}

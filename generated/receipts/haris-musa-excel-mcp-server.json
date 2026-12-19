@@ -1,0 +1,20 @@
+{
+  "api_url": "https://api.github.com/repos/haris-musa/excel-mcp-server",
+  "canonical_repository": "haris-musa/excel-mcp-server",
+  "canonical_url": "https://github.com/haris-musa/excel-mcp-server",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-19T10:39:59.291550Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "74c19198d1906b07e32e2879b50d52e95973a77c8cc268e4396b201398af1c09",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "273677093546e487a5658a226e578f4c7dd5ab2ce0b252d131b76e97c5b3f3db",
+    "Dockerfile": "e2a440d30cfaa1321d3a119b56190ec9af33ee558a79cf6da7f921a0301187d4",
+    "LICENSE": "095b88e8690eb78079af0ffe38a1845d9aadd92f4a8d19b18be0479a233579e6",
+    "README.md": "c583bbd185648fb52e68876894cae548ecb4bfa74beb69d55c29e08ffa3347b4",
+    "pyproject.toml": "9a1a7684f6e06afa2162e05b7b7ff65024d7ae6b8c2359a33a67a97dcb71da86",
+    "server.json": "1ecf663368e42e2bfd0faa0e27dc86b6c765dcda4d733ae3ca11f90ca264a975"
+  },
+  "source_query": "topic:mcp-server language:python stars:>10"
+}
