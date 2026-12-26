@@ -1,0 +1,136 @@
+{
+  "categories": [
+    "mcp_server",
+    "plugin",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node",
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "mcp",
+      "python"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://api.repowise.dev/ci/coverage",
+    "https://api.repowise.dev/mcp",
+    "https://discord.gg/cQVpuDB6rh",
+    "https://docs.repowise.dev",
+    "https://docs.repowise.dev/setup.md",
+    "https://fsf.org/",
+    "https://github.com/repowise-dev/repowise",
+    "https://github.com/repowise-dev/repowise/blob/main/.github/CONTRIBUTING.md",
+    "https://github.com/repowise-dev/repowise/blob/main/LICENSE",
+    "https://github.com/repowise-dev/repowise/blob/main/README.zh-CN.md",
+    "https://github.com/repowise-dev/repowise/blob/main/ROADMAP.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/BENCHMARKS.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/CHANGELOG.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/README.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/agent/INTEGRATIONS.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/agent/MCP_TOOLS.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/agent/VSCODE.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/business/COMMERCIAL.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/business/SECURITY_COMPLIANCE.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/layers/BUG_HISTORY.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/layers/CHANGE_RISK.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/layers/CODE_HEALTH.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/layers/DEAD_CODE.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/layers/DECISIONS.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/layers/DOC_DRIFT.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/layers/GRAPH.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/layers/LANGUAGE_SUPPORT.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/layers/OWNERSHIP.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/layers/REFACTORING.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/layers/RUNTIME_EVIDENCE.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/layers/SECURITY.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/layers/TEST_INTELLIGENCE.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/layers/WIKI.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/reference/CLI_REFERENCE.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/reference/PLUGINS.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/reference/TELEMETRY.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/scale/WORKSPACES.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/scale/WORKSPACES.md#api-contract-extraction",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/start/CI.md",
+    "https://github.com/repowise-dev/repowise/blob/main/docs/start/GIT_HOSTS.md"
+  ],
+  "environment_variable_names": [
+    "ACTIONS_ID_TOKEN_REQUEST_TOKEN",
+    "ACTIONS_ID_TOKEN_REQUEST_URL",
+    "CACHE_KEY",
+    "GH_TOKEN",
+    "GIT_HOSTS",
+    "LANGUAGE_SUPPORT",
+    "REPORTS",
+    "RUN_URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {
+    "server.json": {
+      "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+      "description": "This repo's dependency graph, git history and decisions, so your agent answers from evidence.",
+      "name": "dev.repowise/repowise",
+      "packages": [
+        {
+          "identifier": "repowise",
+          "packageArguments": [
+            {
+              "description": "The repowise CLI subcommand that starts the MCP server",
+              "type": "positional",
+              "value": "mcp"
+            },
+            {
+              "description": "Path to the repository to serve, indexed first with `repowise init`. Optional: if omitted, the server serves the nearest indexed repository at or above the working directory, falling back to the working directory itself when there is none.",
+              "format": "filepath",
+              "isRequired": false,
+              "type": "positional",
+              "valueHint": "repo_path"
+            },
+            {
+              "description": "Transport protocol",
+              "name": "--transport",
+              "type": "named",
+              "value": "stdio"
+            }
+          ],
+          "registryType": "pypi",
+          "transport": {
+            "type": "stdio"
+          },
+          "version": "0.65.0"
+        }
+      ],
+      "remotes": [
+        {
+          "type": "streamable-http",
+          "url": "https://api.repowise.dev/mcp"
+        }
+      ],
+      "repository": {
+        "source": "github",
+        "url": "https://github.com/repowise-dev/repowise"
+      },
+      "title": "Repowise",
+      "version": "0.65.0",
+      "websiteUrl": "https://www.repowise.dev"
+    }
+  },
+  "project": "hermes",
+  "provenance_receipt": "generated/receipts/repowise-dev-repowise.json",
+  "schema_version": 1,
+  "source_repository": "repowise-dev/repowise",
+  "source_url": "https://github.com/repowise-dev/repowise",
+  "status": "disabled_pending_review"
+}

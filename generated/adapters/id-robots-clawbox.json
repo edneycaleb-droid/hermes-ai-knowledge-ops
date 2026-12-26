@@ -1,0 +1,95 @@
+{
+  "categories": [
+    "agent",
+    "api",
+    "mcp_server",
+    "memory",
+    "plugin",
+    "tool"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "hermes",
+      "mcp",
+      "openai-compatible",
+      "typescript"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://api.star-history.com/svg?repos=ID-Robots/clawbox&type=Date",
+    "https://clawbox.com",
+    "https://clawbox.com/",
+    "https://control.example.com",
+    "https://developer.nvidia.com/embedded/jetpack-sdk-62",
+    "https://discord.gg/vsTsaY4Tuk",
+    "https://docs.clawbox.com",
+    "https://docs.clawbox.com/editions/overview",
+    "https://docs.clawbox.com/editions/switching",
+    "https://docs.clawbox.com/guides/chat",
+    "https://docs.clawbox.com/guides/clawbox-ai",
+    "https://docs.clawbox.com/guides/local-ai",
+    "https://docs.clawbox.com/guides/memory-shard",
+    "https://docs.clawbox.com/llms.txt",
+    "https://docs.clawbox.com/quickstart",
+    "https://docs.clawbox.com/setup/first-boot",
+    "https://docs.clawbox.com/support/recovery",
+    "https://docs.clawbox.com/support/troubleshooting",
+    "https://docs.clawbox.com/support/updating",
+    "https://docs.clawbox.com/technical/agent-interface",
+    "https://docs.clawbox.com/technical/ai-providers",
+    "https://docs.clawbox.com/technical/architecture",
+    "https://docs.clawbox.com/technical/quick-reference",
+    "https://docs.clawbox.com/whats-new",
+    "https://github.com/ID-Robots",
+    "https://github.com/ID-Robots/clawbox",
+    "https://github.com/ID-Robots/clawbox.git",
+    "https://github.com/ID-Robots/clawbox/releases/latest",
+    "https://github.com/ID-Robots/clawbox/stargazers",
+    "https://github.com/openclaw/openclaw",
+    "https://i.ytimg.com/vi/GlAdIWvbpBs/hqdefault.jpg",
+    "https://img.shields.io/badge/",
+    "https://img.shields.io/badge/Bun-fbf0df?style=flat-square&logo=bun&logoColor=black",
+    "https://img.shields.io/badge/Discord-Join_Community-5865F2?style=flat-square&logo=discord&logoColor=white",
+    "https://img.shields.io/badge/Next.js_16-black?style=flat-square&logo=next.js",
+    "https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white",
+    "https://img.shields.io/badge/license-Source_Available-blue?style=flat-square",
+    "https://img.shields.io/badge/platform-NVIDIA_Jetson-76b900?style=flat-square&logo=nvidia",
+    "https://img.shields.io/github/stars/ID-Robots/clawbox?style=flat-square",
+    "https://img.shields.io/github/v/release/ID-Robots/clawbox?style=flat-square&color=success"
+  ],
+  "environment_variable_names": [
+    "ALLOWED_HOSTS",
+    "CLAWBOX_GATEWAY_PORT",
+    "CLAWBOX_MCP_TOKEN",
+    "CLAWBOX_PORT",
+    "CLAWBOX_TERMINAL_WS_PORT",
+    "GATEWAY_PORT",
+    "HOSTNAME",
+    "NOVNC_WS_PORT",
+    "OLLAMA_HOST",
+    "PORT",
+    "SESSION_SECRET",
+    "TERMINAL_WS_PORT",
+    "URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "hermes",
+  "provenance_receipt": "generated/receipts/id-robots-clawbox.json",
+  "schema_version": 1,
+  "source_repository": "ID-Robots/clawbox",
+  "source_url": "https://github.com/ID-Robots/clawbox",
+  "status": "disabled_pending_review"
+}

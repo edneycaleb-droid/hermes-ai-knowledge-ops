@@ -1,0 +1,21 @@
+{
+  "api_url": "https://api.github.com/repos/aliasunder/vault-cortex",
+  "canonical_repository": "aliasunder/vault-cortex",
+  "canonical_url": "https://github.com/aliasunder/vault-cortex",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-26T19:40:19.013666Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "09478f1a2a4710292d13743827459f3059816b864914e699dda3c3af4e654c3d",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "64c4a94dea1ef91bd104f5075ae46f7152164ba6b5a13122c2bd6962ff1029bd",
+    "Dockerfile": "494193cc87525c19c9b199627c93ed47c73f9a79e1c6de972e2297a58e1a92bb",
+    "LICENSE": "ff08ea90f39675118e296a0fd889ee515ce3952b3012109be13a62ff1c76029d",
+    "README.md": "862bb5da06c4f96e3359a78d6b09d13818bc8fc6c1ed28fd91d11659cbc42e43",
+    "docker-compose.yml": "07f40ff70d060be90315f2c2583e690ba02f3db8f2767e0e0a409c7dd4a7d1cb",
+    "package.json": "77b64224dfcf69622e370e90f462a0a6ba21eabb7f1686172a7bc97e47b3c460",
+    "server.json": "c2202f3131d236ca42034f855c9df19e7a0c6b700b1e722be68e3794cb3d9c3e"
+  },
+  "source_query": "topic:mcp-server language:typescript stars:>10"
+}

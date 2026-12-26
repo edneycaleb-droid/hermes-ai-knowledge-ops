@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/avenoxai/avenoxbeyin",
+  "canonical_repository": "avenoxai/avenoxbeyin",
+  "canonical_url": "https://github.com/avenoxai/avenoxbeyin",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-26T19:39:32.041936Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "725ed19c87388bbda675062b959cd2e59cbf5944c43c461c7ac23353fb714e1d",
+  "sampled_file_digests": {
+    "LICENSE": "c108d012cb8624f5731dd36491a3b61c63df9d7a9d869af2776aa7e3a79b2299",
+    "README.md": "a24b64b705e58b28b27de8d768af9b9d00f391960ba40a936a19c4562729cb3c"
+  },
+  "source_query": "\"hermes agent\" skill in:name,description,readme"
+}
