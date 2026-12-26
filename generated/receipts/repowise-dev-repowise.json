@@ -1,0 +1,20 @@
+{
+  "api_url": "https://api.github.com/repos/repowise-dev/repowise",
+  "canonical_repository": "repowise-dev/repowise",
+  "canonical_url": "https://github.com/repowise-dev/repowise",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-26T19:40:05.220821Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "d7148e8e765e3a29da462b66c1d2a65f708780d6613f8a71a145f78acdcb9067",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "d0400a6c1885ea650c70d312a27c5fa77bea9f4e3124d3d31670cd8c7b9aa4c2",
+    "LICENSE": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+    "README.md": "df51e71261cccba7d25659f56df5a298079118fbf7d83768ee0c4852f092801c",
+    "package.json": "12a7ac9351e16247447ee5ab8bceae5ef066635ecf969a3984c6796152388ea0",
+    "pyproject.toml": "306d994ce3ca17ac5636ea207181cc82b5331f06104f6614d5a18d6d3a0ad217",
+    "server.json": "4e56d501b71bc1e6db71204e908239828008505be174b675ab85588e9604534a"
+  },
+  "source_query": "topic:mcp-server language:python stars:>10"
+}

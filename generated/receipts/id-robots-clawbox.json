@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/ID-Robots/clawbox",
+  "canonical_repository": "ID-Robots/clawbox",
+  "canonical_url": "https://github.com/ID-Robots/clawbox",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-26T19:39:51.570096Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "3e6fba11dbe48f0b73e61c28bbc6893ff5a3af59d92db4ca59121770c6427425",
+  "sampled_file_digests": {
+    "LICENSE": "12a48e219a55f690be4bcfc48d2c600214798a8e5030702386bbd6cd4d8f0f07",
+    "README.md": "16b61aaa7f372ea22f3c7684b771b878cea57bdda162eb5b9a0b482765f5ddf1",
+    "package.json": "48cc51078fa609adb7bc01af2a31ccb795916b2c97b173e2f14ee49a4b8f99f9"
+  },
+  "source_query": "\"model context protocol\" hermes in:name,description,readme"
+}

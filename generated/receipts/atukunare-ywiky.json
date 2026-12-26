@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/atukunare/Ywiky",
+  "canonical_repository": "atukunare/Ywiky",
+  "canonical_url": "https://github.com/atukunare/Ywiky",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-26T19:40:34.892307Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "6f165a3ab74959801ae8efb257de4718a7dbb9fc6d5347f51b69b38599a043fa",
+  "sampled_file_digests": {
+    "LICENSE": "c9feab94c41c026823c7a7178b1204b048c7b44b02789a4d15c87f23f00a6829",
+    "README.md": "1a6085858e4918631e22c107e7b5fe0b218467ccbd5f7bb8d98366acd1989075"
+  },
+  "source_query": "\"agent skill\" topic:ai-agent stars:>10"
+}

@@ -1,0 +1,49 @@
+{
+  "categories": [
+    "agent",
+    "mcp_server",
+    "plugin",
+    "skill",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "node"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [],
+    "targets_matched": [
+      "mcp",
+      "typescript"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://github.com/stellar/rs-soroban-sdk",
+    "https://github.com/stellar/stellar-cli",
+    "https://github.com/stellar/stellar-cli/releases",
+    "https://github.com/stellar/stellar-cli/releases/download/v30.1.0/stellar-cli-30.1.0-x86_64-unknown-linux-gnu.tar.gz",
+    "https://github.com/usainbluntmx/tsoroban#readme",
+    "https://github.com/usainbluntmx/tsoroban.git",
+    "https://github.com/usainbluntmx/tsoroban/issues",
+    "https://soroban-testnet.stellar.org"
+  ],
+  "environment_variable_names": [
+    "DEMO_SECRET",
+    "RPC_URL",
+    "TOKEN_ID"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "hermes",
+  "provenance_receipt": "generated/receipts/usainbluntmx-tsoroban.json",
+  "schema_version": 1,
+  "source_repository": "usainbluntmx/tsoroban",
+  "source_url": "https://github.com/usainbluntmx/tsoroban",
+  "status": "disabled_pending_review"
+}

@@ -1,0 +1,18 @@
+{
+  "api_url": "https://api.github.com/repos/usainbluntmx/tsoroban",
+  "canonical_repository": "usainbluntmx/tsoroban",
+  "canonical_url": "https://github.com/usainbluntmx/tsoroban",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-26T19:39:43.488465Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "20bc397c8b1cda74ab438ae097dd5cff51ceebdbd90de7076fe37166ee5c7856",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "c930ade6a3ce81f9175e29c4c53ca68de3bc6cbd94f9876e5b7b6b55a79d62f4",
+    "LICENSE": "60c154dbaa05fce37afc00f596a0d12c1efab07ccaafa7a0ab6c354b0ce28913",
+    "README.md": "74bfcb3d91d60a6aec5958fb1eeeec7fcacf31bab4e9654f7e74686333f14f1a",
+    "package.json": "77c5ef11b025fef8b5ef2cb34d601355162ab0347b64ec3ed9c932c8bf99b65a"
+  },
+  "source_query": "\"model context protocol\" hermes in:name,description,readme"
+}

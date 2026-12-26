@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/SaakarChaudhary/Q",
+  "canonical_repository": "SaakarChaudhary/Q",
+  "canonical_url": "https://github.com/SaakarChaudhary/Q",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2026-12-26T19:39:40.934529Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "75252d0cd2288752331facf978fa4be5728a9f3b0de55a276d0d89c4d4d9eecd",
+  "sampled_file_digests": {
+    "LICENSE": "ad6bffdc1cc1536a895c6f49378bb6fb2dea981cce03e8ef65b5c0c86b32e428",
+    "README.md": "7fb6f8445177eb28f5ed1282c2d3ac567dc0f3e854a22c86f2f488c96c9dd9a4",
+    "requirements.txt": "cb91b5bcf806536959a2239409229a4e8ec4a72944a0f2ce2fc72e74280cc89a"
+  },
+  "source_query": "\"model context protocol\" hermes in:name,description,readme"
+}

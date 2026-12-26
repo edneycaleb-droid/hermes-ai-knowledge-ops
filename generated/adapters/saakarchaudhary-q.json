@@ -1,0 +1,62 @@
+{
+  "categories": [
+    "agent",
+    "mcp_server",
+    "memory",
+    "plugin",
+    "tool"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [],
+    "targets_matched": [
+      "hermes",
+      "mcp",
+      "python"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://dashboard.composio.dev/",
+    "https://docs.composio.dev/docs/sessions-via-mcp",
+    "https://docs.composio.dev/docs/sessions/connections",
+    "https://docs.composio.dev/docs/sessions/create-and-reuse",
+    "https://formulaworks.in/q",
+    "https://github.com/NousResearch/hermes-agent",
+    "https://github.com/SaakarChaudhary",
+    "https://github.com/SaakarChaudhary/Q.git",
+    "https://github.com/SaakarChaudhary/Q/actions/workflows/checks.yml",
+    "https://github.com/SaakarChaudhary/Q/actions/workflows/checks.yml/badge.svg?branch=main",
+    "https://github.com/SaakarChaudhary/Q/issues",
+    "https://github.com/SaakarChaudhary/Q/releases",
+    "https://hermesagent.com/docs/user-guide/features/mcp",
+    "https://hermesagent.com/docs/user-guide/messaging/whatsapp",
+    "https://hermesagent.com/docs/user-guide/skills/optional/productivity/productivity-telephony",
+    "https://img.shields.io/badge/license-MIT-92e7c9?style=flat",
+    "https://img.shields.io/badge/python-3.11%2B-92beff?style=flat",
+    "https://img.shields.io/badge/status-developer%20preview-e8c485?style=flat"
+  ],
+  "environment_variable_names": [
+    "BLAND_API_KEY",
+    "COMPOSIO_API_KEY",
+    "COMPOSIO_MCP_URL",
+    "TWILIO_AUTH_TOKEN",
+    "URL",
+    "VAPI_API_KEY"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "hermes",
+  "provenance_receipt": "generated/receipts/saakarchaudhary-q.json",
+  "schema_version": 1,
+  "source_repository": "SaakarChaudhary/Q",
+  "source_url": "https://github.com/SaakarChaudhary/Q",
+  "status": "disabled_pending_review"
+}
