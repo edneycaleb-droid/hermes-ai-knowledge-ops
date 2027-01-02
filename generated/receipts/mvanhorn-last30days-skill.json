@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/mvanhorn/last30days-skill",
+  "canonical_repository": "mvanhorn/last30days-skill",
+  "canonical_url": "https://github.com/mvanhorn/last30days-skill",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:01:49.465730Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "c384eb8c2ff4be3cd51cf1fbfb51fbe78240e9d5d7c1af4868e7983ccdf35162",
+  "sampled_file_digests": {
+    "LICENSE": "31803213a789825dc419de43542381e1d570b4408cf2bcf2e8a9947a6d3fd2ab",
+    "README.md": "9767ffb67021426bc8b21ab4c0fa3d582644e818db36c59dd1d03305cc2d512a",
+    "pyproject.toml": "15c856862ef383a3fb8f3d8915e705bb5907574f54b9329d8ef70f06b41cee72"
+  },
+  "source_query": "\"agent skill\" topic:ai-agent stars:>10"
+}

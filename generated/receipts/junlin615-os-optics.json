@@ -1,0 +1,18 @@
+{
+  "api_url": "https://api.github.com/repos/JunLin615/os-optics",
+  "canonical_repository": "JunLin615/os-optics",
+  "canonical_url": "https://github.com/JunLin615/os-optics",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:01:37.862506Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "00192524088e3587962b965a6309df27f488d7362bc29700f916f0f1127cf25f",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "32afea6d4825c36bece9f450a8822860500fcbab81b749fb6d8dcbbc4c48e27d",
+    "LICENSE": "87587789531d9669ede4f33898a2286f18157eb120d95e445d472e3ed5c76d1a",
+    "README.md": "38a4e5741724afd522dfcb2e21005005b256efd8566d6d95ccd9c32bc1067d2f",
+    "pyproject.toml": "8a9961fa32fcee7d79d5557d70a9fa3c8be4cf81be9ae43dffb350a42e92b33b"
+  },
+  "source_query": "\"agent skill\" topic:ai-agent stars:>10"
+}

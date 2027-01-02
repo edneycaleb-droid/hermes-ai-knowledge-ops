@@ -1,0 +1,15 @@
+{
+  "api_url": "https://api.github.com/repos/wh000wh000/awesome-jev-live",
+  "canonical_repository": "wh000wh000/awesome-jev-live",
+  "canonical_url": "https://github.com/wh000wh000/awesome-jev-live",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:00:26.380228Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "c4c0c45f36a7e31c62e260a7ab96acff93bed3d41d876de79d6805d720026903",
+  "sampled_file_digests": {
+    "LICENSE": "ba3db39d31fc7881bf66d0a684f492cd142e85f265a5ae566edb5574ed08a37c"
+  },
+  "source_query": "\"model context protocol\" hermes in:name,description,readme"
+}

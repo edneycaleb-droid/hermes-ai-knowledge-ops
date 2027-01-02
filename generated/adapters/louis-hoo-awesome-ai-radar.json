@@ -1,0 +1,79 @@
+{
+  "categories": [
+    "agent",
+    "memory",
+    "skill",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "hermes",
+      "mcp",
+      "python"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://buymeacoffee.com/",
+    "https://github.com/",
+    "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+    "https://github.com/BerriAI/litellm",
+    "https://github.com/Comfy-Org/ComfyUI",
+    "https://github.com/D4Vinci/Scrapling",
+    "https://github.com/Developer-Y/cs-video-courses",
+    "https://github.com/DietrichGebert/ponytail",
+    "https://github.com/Graphify-Labs/graphify",
+    "https://github.com/JuliusBrussee/caveman",
+    "https://github.com/MemPalace/mempalace",
+    "https://github.com/NousResearch/hermes-agent",
+    "https://github.com/OpenMontageInc/OpenMontage",
+    "https://github.com/Significant-Gravitas/AutoGPT",
+    "https://github.com/affaan-m/ECC",
+    "https://github.com/blader/humanizer",
+    "https://github.com/debpalash/VoiceStudio",
+    "https://github.com/f/prompts.chat",
+    "https://github.com/github/spec-kit",
+    "https://github.com/hiyouga/LlamaFactory",
+    "https://github.com/huggingface/transformers",
+    "https://github.com/labmlai/annotated_deep_learning_paper_implementations",
+    "https://github.com/meilisearch/meilisearch",
+    "https://github.com/microsoft/generative-ai-for-beginners",
+    "https://github.com/morluto/rea",
+    "https://github.com/n8n-io/n8n",
+    "https://github.com/netdata/netdata",
+    "https://github.com/obra/superpowers",
+    "https://github.com/ollama/ollama",
+    "https://github.com/open-webui/open-webui",
+    "https://github.com/openclaw/openclaw",
+    "https://github.com/punkpeye/awesome-mcp-servers",
+    "https://github.com/pytorch/pytorch",
+    "https://github.com/rasbt/LLMs-from-scratch",
+    "https://github.com/sansan0/TrendRadar",
+    "https://github.com/shadcn-ui/ui",
+    "https://github.com/supabase/supabase",
+    "https://github.com/tensorflow/tensorflow",
+    "https://github.com/thedotmack/claude-mem",
+    "https://github.com/vllm-project/vllm"
+  ],
+  "environment_variable_names": [],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "hermes",
+  "provenance_receipt": "generated/receipts/louis-hoo-awesome-ai-radar.json",
+  "schema_version": 1,
+  "source_repository": "Louis-Hoo/awesome-ai-radar",
+  "source_url": "https://github.com/Louis-Hoo/awesome-ai-radar",
+  "status": "disabled_pending_review"
+}

@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/Reis2418/journal-kit",
+  "canonical_repository": "Reis2418/journal-kit",
+  "canonical_url": "https://github.com/Reis2418/journal-kit",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T08:59:57.463135Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "7e1f7a8af368c1d8b6cf748a82a67523cb8bbe0092904de1d3e5f8e291ebb63b",
+  "sampled_file_digests": {
+    "LICENSE": "d596884849aae6a5fc3443bfe89fe0e23bf614546c039216f80c7c76d45273ca",
+    "README.md": "72b340b45372f8c7cbce75e7a7089c1e6f8696cf9ceca941e23cdbda59c5c7c8"
+  },
+  "source_query": "\"hermes agent\" skill in:name,description,readme"
+}

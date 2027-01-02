@@ -1,0 +1,16 @@
+{
+  "api_url": "https://api.github.com/repos/zqm0779/skill",
+  "canonical_repository": "zqm0779/skill",
+  "canonical_url": "https://github.com/zqm0779/skill",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:00:09.553611Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "560272a11e07c4397feaf8f3a263a4afb2902cb7d217bc39851352589b32b683",
+  "sampled_file_digests": {
+    "README.md": "c680130b1f3e30d7be8cef8e39d93ccf59b97826e77b8dc68af25ba4b4170d0e",
+    "requirements.txt": "a3d6175c101e5ad4653a8fe1f95eb37b4ab78af26e4c50443d0a1b62024bbc09"
+  },
+  "source_query": "\"hermes agent\" skill in:name,description,readme"
+}
