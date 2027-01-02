@@ -1,0 +1,15 @@
+{
+  "api_url": "https://api.github.com/repos/Louis-Hoo/awesome-ai-radar",
+  "canonical_repository": "Louis-Hoo/awesome-ai-radar",
+  "canonical_url": "https://github.com/Louis-Hoo/awesome-ai-radar",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:00:13.414433Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "11804f5020a9820464bfa307ef3dfeb87ebe73dcae3c4d5d349cdb09c87021c1",
+  "sampled_file_digests": {
+    "README.md": "d662e6a9b8fc5fc6269ed7185be6d744ffd2d668b24eaf8f10119c26d4f111cd"
+  },
+  "source_query": "\"hermes agent\" skill in:name,description,readme"
+}

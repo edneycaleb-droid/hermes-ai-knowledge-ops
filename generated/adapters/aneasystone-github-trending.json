@@ -1,0 +1,81 @@
+{
+  "categories": [
+    "agent",
+    "api",
+    "mcp_server",
+    "memory",
+    "plugin",
+    "skill",
+    "tool"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [
+      "sse"
+    ],
+    "targets_matched": [
+      "hermes",
+      "mcp",
+      "typescript"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://connector.get-ryze.ai/mcp",
+    "https://data.jsdelivr.com/v1/stats/packages/gh/gn-math/html@main/files?period=year",
+    "https://discord.com/invite/zdNChS2fBu",
+    "https://discord.gg/Vvwf4rT5uF",
+    "https://discord.gg/vf8jqnattk",
+    "https://docs.github.com/cn/actions",
+    "https://github.com/06066060606060/t2can-universal-unlock",
+    "https://github.com/0x0funky/agent-sprite-forge",
+    "https://github.com/0x23/MicroManipulatorStepper",
+    "https://github.com/1848639272/AzurAssistant",
+    "https://github.com/2hjaito/davish",
+    "https://github.com/55gms/55GMS",
+    "https://github.com/9929y/genai-mesh-gradient",
+    "https://github.com/ANDRETRIPOL/OpenGhost",
+    "https://github.com/ANYNC/TaskbarLyrics",
+    "https://github.com/AOMediaCodec/SVT-AV2",
+    "https://github.com/ARMSX2/ARMSX3",
+    "https://github.com/ATSDopi/TheStudentRepo",
+    "https://github.com/AbdelStark/awesome-jepa",
+    "https://github.com/Adapta-Projects/Adapta-Colorpack",
+    "https://github.com/Agent-Field/CodeAF",
+    "https://github.com/AgentPhone-AI/skills",
+    "https://github.com/Ale7208/Geometry-Dash-Webport",
+    "https://github.com/AminBlg/SimpleEnglish",
+    "https://github.com/Anil-matcha/open-duet",
+    "https://github.com/Anil-matcha/open-skydive",
+    "https://github.com/Asymptote-Labs/agent-beacon",
+    "https://github.com/Autumn-27/ARTEX",
+    "https://github.com/Autumn-27/ScopeSentry",
+    "https://github.com/Azure/AgentBaker",
+    "https://github.com/B00merang-Project/Windows-10-Dark",
+    "https://github.com/BaaRai/ARTEX",
+    "https://github.com/Barty-Bart/motion-graphics",
+    "https://github.com/Bennettxai/FounderOS",
+    "https://github.com/BitterSecurity/Decepticon",
+    "https://github.com/BlueHeisenberg/SCSKiller",
+    "https://github.com/Christ9038/Ydisks-Xianyu-Helper",
+    "https://github.com/Confetti3/SF4-Ember-Netplay",
+    "https://github.com/CopilotKit/OpenBot",
+    "https://github.com/CursorTouch/Windows-MCP"
+  ],
+  "environment_variable_names": [],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "hermes",
+  "provenance_receipt": "generated/receipts/aneasystone-github-trending.json",
+  "schema_version": 1,
+  "source_repository": "aneasystone/github-trending",
+  "source_url": "https://github.com/aneasystone/github-trending",
+  "status": "disabled_pending_review"
+}

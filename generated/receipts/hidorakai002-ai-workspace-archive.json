@@ -1,0 +1,15 @@
+{
+  "api_url": "https://api.github.com/repos/HIDORAKAI002/ai-workspace-archive",
+  "canonical_repository": "HIDORAKAI002/ai-workspace-archive",
+  "canonical_url": "https://github.com/HIDORAKAI002/ai-workspace-archive",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:00:30.343148Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "9a824f34821a9abed02370368ceda0c6d18fba79fd548f02588160b3d78ae93d",
+  "sampled_file_digests": {
+    "README.md": "2c85e49f670ee05054bd473eed59d2bf9e90c36ea7fe500272b043d31b31e5fe"
+  },
+  "source_query": "\"model context protocol\" hermes in:name,description,readme"
+}

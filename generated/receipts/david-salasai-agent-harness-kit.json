@@ -1,0 +1,18 @@
+{
+  "api_url": "https://api.github.com/repos/David-SalasAI/agent-harness-kit",
+  "canonical_repository": "David-SalasAI/agent-harness-kit",
+  "canonical_url": "https://github.com/David-SalasAI/agent-harness-kit",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:00:05.439592Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "760a3ac83a65785cbf5f2233d978f2691887fadc2753750b6996f087a04122e6",
+  "sampled_file_digests": {
+    ".github/workflows/test.yml": "b833705e9a9d4ee40186d57394da45ff57f7206ed8d11f0e6be898aee664b34b",
+    "LICENSE": "0c2eba14b7e7f62f23d9f8ce861f80f92a8a2965a2bfd2df233ebfe2cc8d4f5a",
+    "README.md": "a195d5dbc59aa0a623a829e5008a29b65c7c6bae8b45d09816535deec7783785",
+    "package.json": "c04067446d240a2d28a0390c212100398244a02838fb7b91a9239963aea288ca"
+  },
+  "source_query": "\"hermes agent\" skill in:name,description,readme"
+}

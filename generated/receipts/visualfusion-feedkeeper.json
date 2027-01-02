@@ -1,0 +1,20 @@
+{
+  "api_url": "https://api.github.com/repos/visualfusion/feedkeeper",
+  "canonical_repository": "visualfusion/feedkeeper",
+  "canonical_url": "https://github.com/visualfusion/feedkeeper",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:01:20.878961Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "a5500a6028b99a99c30061dd6b8e00ed37b0c427e4371580d815734440dee2ee",
+  "sampled_file_digests": {
+    ".github/workflows/ci.yml": "139721ca10d3486496c2b57cc62fc7a58efde5c079f2dee22266df9e1d867412",
+    "Dockerfile": "0c6dee6e06c88dc9720227efa0ce04e96c1c58508b1e199c91505643140ed2ed",
+    "LICENSE": "5cbdb37c2a73377653af4fdedd65d738f9eb04664448202743a5ccbbdc2cabe2",
+    "README.md": "12d3fcf09601e375ec243eccf8a4faa87fdf3ee7d3d0323bc868ab77dafc135b",
+    "package.json": "336d503ddf22d3953d056eaaaff0b49d627c07fbaabc7727cf19bb32ae5f2b9a",
+    "server.json": "f7574507691e7505086be672c0763c5aa86f98d60e998ab5e184338efbafe36f"
+  },
+  "source_query": "topic:mcp-server language:typescript stars:>10"
+}

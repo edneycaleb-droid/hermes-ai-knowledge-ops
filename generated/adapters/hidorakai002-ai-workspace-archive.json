@@ -1,0 +1,81 @@
+{
+  "categories": [
+    "agent",
+    "api",
+    "mcp_server",
+    "memory",
+    "plugin",
+    "skill",
+    "tool",
+    "workflow"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [],
+    "targets_matched": [
+      "mcp",
+      "typescript"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://api.deepseek.com/v1",
+    "https://api.groq.com/openai/v1",
+    "https://api.x.ai/v1",
+    "https://github.com/0xeb/TheBigPromptLibrary",
+    "https://github.com/AgentDeskAI/browser-tools-mcp",
+    "https://github.com/BorisPolonsky/dify-helm",
+    "https://github.com/Budibase/budibase",
+    "https://github.com/ClickHouse/mcp-clickhouse",
+    "https://github.com/FlowiseAI/Flowise",
+    "https://github.com/FlowiseAI/FlowiseDocs",
+    "https://github.com/HIDORAKAI002/ai-workspace-archive.git",
+    "https://github.com/HIDORAKAI002/ai-workspace-archive/blob/main/.github/workflows/sync_upstream.yml",
+    "https://github.com/HIDORAKAI002/ai-workspace-archive/blob/main/file_counts.json",
+    "https://github.com/HIDORAKAI002/ai-workspace-archive/stargazers",
+    "https://github.com/LouisShark/chatgpt_system_prompt",
+    "https://github.com/NVIDIA/NeMo-Guardrails",
+    "https://github.com/NirDiamant/Prompt_Engineering",
+    "https://github.com/QuantGeekDev/mcp-framework",
+    "https://github.com/ScrapeGraphAI/Scrapegraph-ai",
+    "https://github.com/ToolJet/ToolJet",
+    "https://github.com/activepieces/activepieces",
+    "https://github.com/alexei-led/aws-mcp-server",
+    "https://github.com/anthropics/anthropic-cookbook",
+    "https://github.com/apify/actors-mcp-server",
+    "https://github.com/appsmithorg/appsmith",
+    "https://github.com/browserbase/mcp-server-browserbase",
+    "https://github.com/bytebase/dbhub",
+    "https://github.com/bytedance/deer-flow",
+    "https://github.com/delimit-ai/delimit-mcp-server",
+    "https://github.com/directus/directus",
+    "https://github.com/emretasss/AI-Workflow-Hub-2000-",
+    "https://github.com/enescingoz/awesome-n8n-templates",
+    "https://github.com/ergut/mcp-bigquery-server",
+    "https://github.com/exa-labs/exa-mcp-server",
+    "https://github.com/executeautomation/mcp-playwright",
+    "https://github.com/f/awesome-chatgpt-prompts",
+    "https://github.com/g0t4/mcp-server-commands",
+    "https://github.com/github/awesome-copilot",
+    "https://github.com/github/github-mcp-server",
+    "https://github.com/guardrails-ai/guardrails"
+  ],
+  "environment_variable_names": [
+    "SUPABASE_KEY",
+    "SUPABASE_URL",
+    "URL"
+  ],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "hermes",
+  "provenance_receipt": "generated/receipts/hidorakai002-ai-workspace-archive.json",
+  "schema_version": 1,
+  "source_repository": "HIDORAKAI002/ai-workspace-archive",
+  "source_url": "https://github.com/HIDORAKAI002/ai-workspace-archive",
+  "status": "disabled_pending_review"
+}

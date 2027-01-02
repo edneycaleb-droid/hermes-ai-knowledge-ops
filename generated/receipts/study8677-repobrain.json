@@ -1,0 +1,19 @@
+{
+  "api_url": "https://api.github.com/repos/study8677/repobrain",
+  "canonical_repository": "study8677/repobrain",
+  "canonical_url": "https://github.com/study8677/repobrain",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:00:59.655506Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "2012b82c584cfef27e0264a15d36e97215b1279b9cfc395103694eb129dc7889",
+  "sampled_file_digests": {
+    ".github/workflows/test.yml": "3000f1e4afab5cfe39d53e71323265dee64e8bd6f584bcf70299a5eda54c3906",
+    "Dockerfile": "e1646623fd4017cd0c55c28afac7f7f878022ea0bbcf2f7dccd889d4fc17e3b8",
+    "LICENSE": "12229704c2f831f0ce7a8cb09caa0f2f13671e3c538445c9a51ba8f5007d9aa6",
+    "README.md": "e19177c7349d6b65446c39689567a4c08f4a2d367d93e989dd540a80a4bc8c68",
+    "docker-compose.yml": "a3fe889b8f8388042508dc31bd7a42b41b91027e216f69279165439eba5ca993"
+  },
+  "source_query": "topic:mcp-server language:python stars:>10"
+}

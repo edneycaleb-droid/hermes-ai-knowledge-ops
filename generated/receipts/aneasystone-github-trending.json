@@ -1,0 +1,17 @@
+{
+  "api_url": "https://api.github.com/repos/aneasystone/github-trending",
+  "canonical_repository": "aneasystone/github-trending",
+  "canonical_url": "https://github.com/aneasystone/github-trending",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:00:35.327451Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "001779fed0e2b7877e7ba969d8845082de180aad203d92a73415fc4746880775",
+  "sampled_file_digests": {
+    "LICENSE": "d4204d41eb4c74cd014056a37fc569c75aea6d7edf6fce34b83611d83a82f4ed",
+    "README.md": "0f8c86248573dbd6d4fbfbefc7a3089c7aaf887302c7f05a49cda7ad1b1a6e06",
+    "requirements.txt": "22421115494f3cda625eef97b5333199da12cc13fbeab5d9684bcf06d60f13b7"
+  },
+  "source_query": "\"model context protocol\" hermes in:name,description,readme"
+}

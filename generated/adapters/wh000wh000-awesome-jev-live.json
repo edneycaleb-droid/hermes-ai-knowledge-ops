@@ -1,0 +1,30 @@
+{
+  "categories": [
+    "tool"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [],
+    "targets_matched": [
+      "mcp"
+    ]
+  },
+  "documented_https_endpoints": [],
+  "environment_variable_names": [],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "hermes",
+  "provenance_receipt": "generated/receipts/wh000wh000-awesome-jev-live.json",
+  "schema_version": 1,
+  "source_repository": "wh000wh000/awesome-jev-live",
+  "source_url": "https://github.com/wh000wh000/awesome-jev-live",
+  "status": "disabled_pending_review"
+}

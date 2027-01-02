@@ -1,0 +1,77 @@
+{
+  "categories": [
+    "agent",
+    "api",
+    "memory",
+    "plugin",
+    "skill",
+    "tool"
+  ],
+  "compatibility": {
+    "candidate_runtimes": [
+      "python"
+    ],
+    "integration_mode": "metadata_adapter_only",
+    "mcp_transports": [],
+    "targets_matched": [
+      "mcp",
+      "python"
+    ]
+  },
+  "documented_https_endpoints": [
+    "https://contrib.rocks/image?repo=anbeime/skill",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://github.com/0design/unslop-skill",
+    "https://github.com/398894496-arch/KRouter",
+    "https://github.com/57blocks/ai-security-audit",
+    "https://github.com/777genius/agent-notifications",
+    "https://github.com/9929y/mesh-gradient-generation",
+    "https://github.com/A7s-AI/a7s",
+    "https://github.com/AIDevGTM/gtm-cofounder",
+    "https://github.com/AThevon/genjutsu",
+    "https://github.com/Aboudjem/humanizer-skill",
+    "https://github.com/Aboudjem/ui-ux-suite",
+    "https://github.com/AbubakrChan/product-launch-motion",
+    "https://github.com/AceDataCloud/Skills",
+    "https://github.com/AgriciDaniel/claude-seo",
+    "https://github.com/Alisa0808/vibe-creating-skill",
+    "https://github.com/AlphaMao1/AlphaMao-technology-mapping",
+    "https://github.com/AlphaMao1/AlphaMao_Skills",
+    "https://github.com/Atomic-Mail/atomic-mail-agentic",
+    "https://github.com/AugustusW/audio-tldr-skill",
+    "https://github.com/Aurite-ai/agent-verifier",
+    "https://github.com/AvdLee/SwiftUI-Agent-Skill",
+    "https://github.com/Azhi-ss/academic-figure-skills",
+    "https://github.com/BehiSecc/VibeSec-Skill",
+    "https://github.com/BingoWon/apple-rag-mcp",
+    "https://github.com/Bomx/distribb-skill",
+    "https://github.com/BrianRWagner/ai-marketing-claude-code-skills",
+    "https://github.com/CHSZLab/AgenticAlgorithmEngineering",
+    "https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills",
+    "https://github.com/Cap-go/capgo-skills",
+    "https://github.com/Charlie85270/Dorothy",
+    "https://github.com/ChatCut-Inc/agent-plugin",
+    "https://github.com/ClickHouse/loom",
+    "https://github.com/CloudAI-X/threejs-skills",
+    "https://github.com/ColinGPT9/clips-studio",
+    "https://github.com/Continuum-AI-Corp/OrcaReplay",
+    "https://github.com/Correr-Zhou/code2image-master",
+    "https://github.com/CosmoBlk/email-marketing-bible",
+    "https://github.com/DannylydST/sorftime-seller-agent",
+    "https://github.com/DeadInternetStudios/100x-engineer-skill"
+  ],
+  "environment_variable_names": [],
+  "execution": {
+    "activation_requires_human_approval": true,
+    "auto_execute": false,
+    "auto_install": false,
+    "enabled": false
+  },
+  "mcp_manifests": {},
+  "project": "hermes",
+  "provenance_receipt": "generated/receipts/zqm0779-skill.json",
+  "schema_version": 1,
+  "source_repository": "zqm0779/skill",
+  "source_url": "https://github.com/zqm0779/skill",
+  "status": "disabled_pending_review"
+}

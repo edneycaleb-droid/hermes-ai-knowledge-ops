@@ -1,0 +1,15 @@
+{
+  "api_url": "https://api.github.com/repos/ai-boost/awesome-a2a",
+  "canonical_repository": "ai-boost/awesome-a2a",
+  "canonical_url": "https://github.com/ai-boost/awesome-a2a",
+  "collection_method": "GitHub REST API GET only",
+  "default_branch": "main",
+  "executed_upstream_code": false,
+  "fetched_at": "2027-01-02T09:00:22.216338Z",
+  "installed_upstream_dependencies": false,
+  "metadata_digest": "75b2ce79fdb346f6ad9d6fe28a070e2ddea307dc58c25cf27defc89431cf0451",
+  "sampled_file_digests": {
+    "LICENSE": "c7ec563b0eb91566e33626f7537045955ab2415658699572bff20c14984afbcd"
+  },
+  "source_query": "\"model context protocol\" hermes in:name,description,readme"
+}
